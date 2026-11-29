@@ -50998,5 +50998,22 @@
         "count": 5
       }
     ]
+  },
+  {
+    "timestamp": "2026-11-29T10:00:32.886Z",
+    "keywords": [
+      {
+        "word": "Spania",
+        "count": 8
+      },
+      {
+        "word": "Rusia",
+        "count": 7
+      },
+      {
+        "word": "Ucraina",
+        "count": 6
+      }
+    ]
   }
 ]
