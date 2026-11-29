@@ -51100,5 +51100,22 @@
         "count": 5
       }
     ]
+  },
+  {
+    "timestamp": "2026-11-29T17:00:58.987Z",
+    "keywords": [
+      {
+        "word": "Accident",
+        "count": 8
+      },
+      {
+        "word": "Spania",
+        "count": 6
+      },
+      {
+        "word": "dolari",
+        "count": 6
+      }
+    ]
   }
 ]
