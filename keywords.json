@@ -51661,5 +51661,22 @@
         "count": 8
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-01T04:00:33.869Z",
+    "keywords": [
+      {
+        "word": "României",
+        "count": 9
+      },
+      {
+        "word": "Rusiei",
+        "count": 9
+      },
+      {
+        "word": "națională",
+        "count": 8
+      }
+    ]
   }
 ]
