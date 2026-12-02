@@ -51814,5 +51814,90 @@
         "count": 10
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-01T14:50:25.211Z",
+    "keywords": [
+      {
+        "word": "murit",
+        "count": 19
+      },
+      {
+        "word": "Națională",
+        "count": 16
+      },
+      {
+        "word": "Mihai",
+        "count": 12
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T18:51:12.098Z",
+    "keywords": [
+      {
+        "word": "Nicușor",
+        "count": 18
+      },
+      {
+        "word": "Națională",
+        "count": 17
+      },
+      {
+        "word": "murit",
+        "count": 15
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T20:16:43.232Z",
+    "keywords": [
+      {
+        "word": "Națională",
+        "count": 16
+      },
+      {
+        "word": "Grindeanu",
+        "count": 14
+      },
+      {
+        "word": "Nicușor",
+        "count": 10
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01T22:48:42.259Z",
+    "keywords": [
+      {
+        "word": "Națională",
+        "count": 16
+      },
+      {
+        "word": "României",
+        "count": 13
+      },
+      {
+        "word": "Niculescu",
+        "count": 12
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-02T01:05:45.869Z",
+    "keywords": [
+      {
+        "word": "Națională",
+        "count": 14
+      },
+      {
+        "word": "murit",
+        "count": 11
+      },
+      {
+        "word": "României",
+        "count": 11
+      }
+    ]
   }
 ]
