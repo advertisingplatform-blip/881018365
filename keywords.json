@@ -52137,5 +52137,22 @@
         "count": 10
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-05T14:50:22.945Z",
+    "keywords": [
+      {
+        "word": "Cluj",
+        "count": 9
+      },
+      {
+        "word": "ELCEN",
+        "count": 7
+      },
+      {
+        "word": "murit",
+        "count": 7
+      }
+    ]
   }
 ]
