@@ -1,10 +1,465 @@
 [
   {
+    "title": "Problemele de la Cadastru, eșecul digitalizării și lipsa datelor despre tranzacții ne scapă de creșterea impozitelor",
+    "link": "https://jurnalul.ro/bani-afaceri/economia/cadastru-esec-digitalizare-impozite-locale-jalon-pnrr-1051605.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/09/cadastru-esec-digitalizare-impozite-locale-jalon-pnrr-19039267.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-09T06:00:01.000Z"
+  },
+  {
+    "title": "Termenul de depunere a ofertelor pentru cumpărarea combinatului Liberty Galaţi, prelungit; 7 investitori au achiziţionat caietul de sarcini",
+    "link": "https://www.g4media.ro/termenul-de-depunere-a-ofertelor-pentru-cumpararea-combinatului-liberty-galati-prelungit-7-investitori-au-achizitionat-caietul-de-sarcini.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2024/02/ID195344_INQUAM_Photos_Ovidiu_Iordachi.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-09T05:58:40.000Z"
+  },
+  {
+    "title": "Ajutorul pentru veteranii de război va crește. Anunțul făcut de Florin Manole, ministrul Muncii",
+    "link": "https://www.gandul.ro/actualitate/majorarea-ajutorului-pentru-veteranii-de-razboi-va-creste-anuntul-facut-de-florin-manole-ministrul-muncii-21085474",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/11/8053039-mediafax_foto-alexandru_dobre-scaled-e1796795843845-1280x717.jpg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-09T05:58:29.000Z"
+  },
+  {
+    "title": "Fabricăm pentru alții: România este lider în UE la producția de biciclete clasice, dar se află la coada clasamentului când vine vorba de utilizarea lor / Românii preferă autobuzul și mersul pe jos",
+    "link": "https://www.g4media.ro/fabricam-pentru-altii-romania-este-lider-in-ue-la-productia-de-biciclete-clasice-dar-se-afla-la-coada-clasamentului-cand-vine-vorba-de-utilizarea-lor-romanii-prefera-autobuzul-si-mersul-pe-jos.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2025/07/admin-ajax-34-1.jpeg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-09T05:57:55.000Z"
+  },
+  {
+    "title": "Două persoane și trei companii din Republica Moldova, sancționate de SUA pentru intermedierea transportului de petrol iranian",
+    "link": "https://www.g4media.ro/doua-persoane-si-trei-companii-din-republica-moldova-sanctionate-de-sua-pentru-intermedierea-transportului-de-petrol-iranian.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2023/12/sonda-petrol-prahova-doi.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-09T05:56:45.000Z"
+  },
+  {
+    "title": "Rodri, după victoria Barcelonei în fața fostei sale echipe, Manchester City: „Un moment special”",
+    "link": "https://www.mediafax.ro/sport/rodri-dupa-victoria-barcelonei-in-fata-fostei-sale-echipe-manchester-city-un-moment-special-23856543",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/rodri-1200x830.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-09T05:55:26.000Z"
+  },
+  {
+    "title": "Ambulanță cuprinsă de flăcări în timp ce transporta un pacient",
+    "link": "https://www.gorjonline.ro/ambulanta-cuprinsa-de-flacari-in-timp-ce-transporta-un-pacient/",
+    "image": "https://www.gorjonline.ro/wp-content/uploads/2026/12/ambulanta-incendiu.jpg",
+    "source": "www.gorjonline.ro",
+    "pubDate": "2026-12-09T05:54:50.000Z"
+  },
+  {
+    "title": "Problema refugiilor-containere puse pe munți de Salvamont ISU Lions",
+    "link": "https://zoso.ro/problema-refugiilor-containere-puse-munti-salvamont-lions/",
+    "image": "https://zoso.ro/img/2026/12/refugiu-rasturnat-4-900x375.jpg",
+    "source": "zoso.ro",
+    "pubDate": "2026-12-09T05:51:33.000Z"
+  },
+  {
+    "title": "Primul studiu din România privind metoda „cangur” / Peste 98% dintre prematurii monitorizați la Sibiu și Satu Mare au beneficiat de contact piele pe piele / ”Metoda cangur salvează viețile nou-născuților”",
+    "link": "https://www.g4media.ro/primul-studiu-din-romania-privind-metoda-cangur-peste-98-dintre-prematurii-monitorizati-la-sibiu-si-satu-mare-au-beneficiat-de-contact-piele-pe-piele-metoda-cangur-salve.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2021/06/picior-bebelus.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-09T05:51:25.000Z"
+  },
+  {
+    "title": "Războiul din Ucraina, atac masiv asupra Kievului și Zaporijjei: rachete și drone asupra obiectivelor militar-industriale",
+    "link": "https://www.mediafax.ro/externe/razboiul-din-ucraina-atac-masiv-asupra-kievului-si-zaporijjei-rachete-si-drone-asupra-obiectivelor-militar-industriale-23856541",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169440-hepta_mediafax_foto-dpa_hepta-1200x800.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-09T05:50:47.000Z"
+  },
+  {
+    "title": "Un secretar de stat la Ministerul Culturii din Republica Moldova a demisionat după doar o zi în funcție. El prezenta un risc de securitate, potrivit verificării oficiale",
+    "link": "https://www.g4media.ro/un-secretar-de-stat-la-ministerul-culturii-din-republica-moldova-a-demisionat-dupa-doar-o-zi-in-functie-el-prezenta-un-risc-de-securitate-potrivit-verificarii-oficiale.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/12/Andrei-Zapsa.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-09T05:50:29.000Z"
+  },
+  {
+    "title": "Rusia acuză Europa că sabotează negocierile privind Ucraina. „Poziţia europenilor nu este doar ruptă de realitate şi neproductivă”",
+    "link": "https://www.digi24.ro/stiri/externe/rusia-acuza-europa-ca-saboteaza-negocierile-privind-ucraina-pozitia-europenilor-nu-este-doar-rupta-de-realitate-si-neproductiva-4071541",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMSUyRjIwJTJGMjQ1MjYzNl8yNDUy/NjM2X1NlcmdoZWktUmlhYmtvdi1wcm9m/aW1lZGlhLmpwZyZoYXNoPTIwMTBmYzdkMTE2NWI2ODllOGFkODlmZTk4ZjIzY2M4.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-09T05:49:22.000Z"
+  },
+  {
+    "title": "Ilie Bolojan despre reforma administrativă a PSD: Este o perdea de fum a Guvernului Niculescu. Dacă aduni două comune sărace, nu ai o comună bogată",
+    "link": "https://www.cotidianul.ro/ilie-bolojan-despre-reforma-administrativa-a-psd-este-o-perdea-de-fum-a-guvernului-niculescu-daca-aduni-doua-comune-sarace-nu-ai-o-comuna-bogata/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-09T05:49:18.000Z"
+  },
+  {
+    "title": "Aproape un sfert dintre români se consideră săraci. România ocupă locul al treilea în UE",
+    "link": "https://www.mediafax.ro/social/aproape-un-sfert-dintre-romani-se-considera-saraci-romania-ocupa-locul-al-treilea-in-ue-23856533",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/01/saracie-poverty-4561704_1280-1024x682.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-09T05:47:52.000Z"
+  },
+  {
+    "title": "Un oraș de coastă din Italia, divizat de planurile construirii unui port pentru nave de croazieră",
+    "link": "https://www.mediafax.ro/externe/un-oras-de-coasta-din-italia-divizat-de-planurile-construirii-unui-port-pentru-nave-de-croaziera-23856540",
+    "image": "https://www.mediafax.ro/wp-content/uploads/images/1/3614/5231313/1-aeroportul-fiumicino.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-09T05:45:40.000Z"
+  },
+  {
+    "title": "ANAF începe verificările în rândul contabililor. Fiscul vrea să-i depisteze pe cei care încasează bani „la negru” de la clienți",
+    "link": "https://www.realitatea.net/stiri/economie/anaf-incepe-verificarile-in-randul-contabililor-fiscul-vrea-sa-i-depisteze-pe-cei-care-incaseaza-bani-la-negru-de-la-clienti-0qsuco",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/10/anaf-EzqvKE.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-09T05:44:09.000Z"
+  },
+  {
+    "title": "Proteste violente în mijlocul unui târg de Crăciun din Franța. Comercianții și-au închis magazinele. Polițiștii au intervenit în forță",
+    "link": "https://www.gandul.ro/international/proteste-violente-in-mijlocul-unui-targ-de-craciun-din-franta-comerciantii-si-au-inchis-magazinele-politistii-au-intervenit-in-forta-21085465",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/proteste-franta.jpg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-09T05:42:35.000Z"
+  },
+  {
+    "title": "Italienii conduc anual cât să ajungă la Soare de 3.000 de ori",
+    "link": "https://www.mediafax.ro/auto/italienii-conduc-anual-cat-sa-ajunga-la-soare-de-3-000-de-ori-23856537",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/trafic-greu.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-09T05:42:14.000Z"
+  },
+  {
+    "title": "Băile Herculane se restaurează cu fonduri europene",
+    "link": "https://jurnalul.ro/bani-afaceri/economia/statiunea-baile-herculane-reabilitare-fonduri-europene-1051598.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/09/statiunea-baile-herculane-reabilitare-fonduri-europene-19039251.jpeg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-09T05:40:01.000Z"
+  },
+  {
+    "title": "Compania greacă Hellenic Dairies face o nouă achiziție majoră în România: cumpără compania Friesland, care deține brandul istoric Napolact",
+    "link": "https://www.g4media.ro/compania-greaca-hellenic-dairies-face-o-noua-achizitie-majora-in-romania-cumpara-compania-friesland-care-detine-brandul-istoric-napolact.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2025/09/Napolact.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-09T05:39:35.000Z"
+  },
+  {
+    "title": "Respins din concurs pentru că un funcționar a plecat acasă și nu a primit la timp dosarul de candidatură / Selecția pentru conducerea Aeroportului Iași se mută în instanță / Miza: indemnizație de 7.500 de lei net",
+    "link": "https://www.g4media.ro/respins-din-concurs-pentru-ca-un-functionar-a-plecat-acasa-si-nu-a-primit-la-timp-dosarul-de-candidatura-selectia-pentru-conducerea-aeroportului-iasi-se-muta-in-instanta-miza-indemnizatie-de-7-50.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2024/01/Aeroportul-Iasi-Terminalul-4-e1706003232608.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-09T05:39:13.000Z"
+  },
+  {
+    "title": "Incendiu în București, miercuri dimineață. Pompierii intervin pentru stingerea flăcărilor care au cuprins două clădiri",
+    "link": "https://www.gandul.ro/actualitate/incendiu-in-bucuresti-miercuri-dimineata-pompierii-intervin-pentru-stingerea-flacarilor-care-au-cuprins-doua-cladiri-21085464",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-07-13-39-1280x960.jpeg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-09T05:39:03.000Z"
+  },
+  {
+    "title": "Bolojan, așteptat din nou în fața Comisiei Juridice, în cazul întâlnirii cu șefa CCR, Simina Tănăsescu",
+    "link": "https://www.realitatea.net/stiri/politica/bolojan-asteptat-din-nou-in-fata-comisiei-juridice-in-cazul-intalnirii-cu-sefa-ccr-simina-tanasescu-sjxsnw",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/09/simina-tanasescu-si-ilie-bolojan-qu40HO.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-09T05:39:00.000Z"
+  },
+  {
+    "title": "Război în Ucraina, ziua 1.749. Emisarul și ginerele lui Trump, Jared Kushner, vine la Bruxelles pentru „discuții militare cu europenii”",
+    "link": "https://www.gandul.ro/actualitate/razboi-in-ucraina-ziua-1-749-emisarul-si-ginerele-lui-trump-jared-kushner-vine-la-bruxelles-pentru-discutii-militare-cu-europenii-21085456",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/11/8172017-mediafax_foto-dpa_hepta-1280x854.jpg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-09T05:38:20.000Z"
+  },
+  {
+    "title": "PNL, obligat de AEP să restituie banii cheltuiți pentru promovarea cărții lui Nicolae Ciucă pe panouri publicitare. S-a decis confiscarea a 10 milioane de lei",
+    "link": "https://adevarul.ro/politica/pnl-obligat-de-aep-sa-restituie-banii-cheltuiti-2577624.html",
+    "image": "https://cdn.adh.reperio.news/image-5/5102e935-a98f-4c95-8c66-d4eb516990b6/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-09T05:33:54.000Z"
+  },
+  {
+    "title": "Comerțul dintre Bulgaria și România a înregistrat o creștere record, în ciuda provocărilor economice din Europa",
+    "link": "https://www.g4media.ro/comertul-dintre-bulgaria-si-romania-a-inregistrat-o-crestere-record-in-ciuda-provocarilor-economice-din-europa.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2022/12/afp.com-20130616-PH-PAR-Par7588071-highres-e1670531382744.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-09T05:33:51.000Z"
+  },
+  {
+    "title": "Incendiu devastator la reședința cântărețului James Taylor. „Pagube catastrofale” pentru câștigătorul premiului Grammy",
+    "link": "https://www.mediafax.ro/stirile-zilei/incendiu-devastator-la-resedinta-cantaretului-james-taylor-pagube-catastrofale-pentru-castigatorul-premiului-grammy-23856519",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/james-taylor-1200x800.jpeg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-09T05:33:43.000Z"
+  },
+  {
+    "title": "POVEŞTI DE SUCCES | ‘2nd Life Brewed to Beauty’, când un ingredient din industria berii devine parte dintr-o nouă poveste de frumusețe",
+    "link": "https://zilesinopti.ro/2026/12/09/2nd-life-brewed-to-beauty-cosmetice/",
+    "image": "https://zilesinopti.ro/wp-content/uploads/2026/12/01-2nd-life-brewed-to-beauty-cover.webp",
+    "source": "zilesinopti.ro",
+    "pubDate": "2026-12-09T05:30:51.000Z"
+  },
+  {
+    "title": "Veteranul care a inventat codul pe care nimeni nu l-a putut sparge în cel de-Al Doilea Război Mondial a murit. Cine a fost Thomas Begay",
+    "link": "https://www.libertatea.ro/stiri/veteranul-care-a-inventat-codul-pe-care-nimeni-nu-l-a-putut-sparge-in-cel-de-al-doilea-razboi-mondial-a-murit-z7n6sjm",
+    "image": "https://ocdn.eu/pulscms-transforms/1/DyRktkpTURBXy9jYWQzZjlmYzU1YzhkM2EwMmQyZGQ4Y2QwMGM1NzcwMi5qcGeRlQMAOM0HCM0D9A",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-09T05:30:08.000Z"
+  },
+  {
+    "title": "Incident armat la o clinică stomatologică din Japonia. Doi oameni au murit",
+    "link": "https://www.mediafax.ro/externe/incident-armat-la-o-clinica-stomatologica-din-japonia-doi-oameni-au-murit-23856529",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2025/12/politie-japonia-1024x682.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-09T05:27:35.000Z"
+  },
+  {
+    "title": "Luis Enrique, după remiza cu Aston Villa: „Când nu ești în stare să legi patru-cinci pase consecutive, s-a terminat”",
+    "link": "https://www.mediafax.ro/sport/luis-enrique-dupa-remiza-cu-aston-villa-cand-nu-esti-in-stare-sa-legi-patru-cinci-pase-consecutive-s-a-terminat-23856521",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/luis-enrique-1200x800.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-09T05:27:33.000Z"
+  },
+  {
+    "title": "Austria vrea să prelungească serviciul militar obligatoriu. Ce schimbări sunt pregătite pentru cei recrutați, pe fondul amenințărilor de securitate",
+    "link": "https://www.realitatea.net/stiri/extern/austria-vrea-sa-prelungeasca-serviciul-militar-obligatoriu-ce-schimbari-sunt-pregatite-pentru-cei-recrutati-pe-fondul-amenintarilor-de-securitate-znvdwu",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/6/2026/07/e4b27d014dbcaa19d3dbacbec3c23b7d.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-09T05:25:12.000Z"
+  },
+  {
+    "title": "Kelemen Hunor, despre raportul amânat al anulării prezidențialelor: Vreau să cred că au fost motive serioase, dar cetățenii așteaptă o explicație credibilă",
+    "link": "https://www.cotidianul.ro/kelemen-hunor-despre-raportul-amanat-al-anularii-prezidentialelor-vreau-sa-cred-ca-au-fost-motive-serioase-dar-cetatenii-asteapta-o-explicatie-credibila/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-09T05:23:10.000Z"
+  },
+  {
+    "title": "„Inteligenţa artificială scapă de sub controlul nostru”, anunță șeful Microsoft într-un nou avertisment și cere Congresului SUA să ia măsuri",
+    "link": "https://www.libertatea.ro/stiri/inteligenta-artificiala-scapa-de-sub-controlul-nostru-anunta-seful-microsoft-intr-un-nou-avertisment-si-cere-congresului-sua-sa-ia-masuri-sxwpmy6",
+    "image": "https://ocdn.eu/pulscms-transforms/1/F3BktkpTURBXy85OGMxZTVjMWIyYjRjMWMzMmM5NmFhNjJlOTNlYmJiYy5qcGeRlQMAMM0EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-09T05:22:18.000Z"
+  },
+  {
+    "title": "Țara europenă în care dezghețarea mașinii cu motorul pornit costă peste 400 de euro",
+    "link": "https://www.mediafax.ro/auto/tara-europena-in-care-dezghetarea-masinii-cu-motorul-pornit-costa-peste-400-de-euro-23856523",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/masina-parbriz-gheata-1200x800.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-09T05:21:03.000Z"
+  },
+  {
+    "title": "Societatea SALROM pregătește deschiderea unei noi mine turistice la Praid",
+    "link": "https://jurnalul.ro/special-jurnalul/interviuri/salrom-nou-deschidere-mina-salina-praid-1051597.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/09/salrom-nou-deschidere-mina-salina-praid-19039248.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-09T05:20:01.000Z"
+  },
+  {
+    "title": "Europa va avea nevoie de tot mai mulți muncitori străini. În următorii 20 de ani, populația activă ar putea scădea cu 30 de milioane de persoane",
+    "link": "https://www.mediafax.ro/economic/europa-va-avea-nevoie-de-tot-mai-multi-muncitori-straini-in-urmatorii-20-de-ani-populatia-activa-ar-putea-scadea-cu-30-de-milioane-de-persoane-23856518",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/04/pexels-mohammed-yousif-2463159-16151263-1024x683.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-09T05:18:40.000Z"
+  },
+  {
+    "title": "Finala MasterChef 2026. Cine sunt concurenții care luptă pentru marele premiu ",
+    "link": "https://www.libertatea.ro/entertainment/finala-masterchef-2026-cine-sunt-concurentii-care-lupta-pentru-marele-premiu-k6vkmm5",
+    "image": "https://ocdn.eu/pulscms-transforms/1/pxgktkpTURBXy8wM2Y1ZGU2NjA2NDVkYjk4YjgyZjU2MzNhZDNkZmFhNC5qcGeRlQMAQc0INM0EnQ",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-09T05:17:38.000Z"
+  },
+  {
+    "title": "Parlamentul Regatului Unit intră în renovare / Prima etapă a lucrărilor costă 3 miliarde de lire / Unele părţi din palat au peste 900 de ani",
+    "link": "https://www.g4media.ro/parlamentul-regatului-unit-intra-in-renovare-prima-etapa-a-lucrarilor-costa-3-miliarde-de-lire-unele-parti-din-palat-au-peste-900-de-ani.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2022/01/lucas-davies-iP8ElEhqHeY-unsplash.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-09T05:15:50.000Z"
+  },
+  {
+    "title": "9 Decembrie, calendarul zilei: Ionuț Lupescu împlinește 58 de ani, Gina Pistol 46. Pe străzile Bucureștiului începe să circule primul tramvai electric",
+    "link": "https://www.gandul.ro/actualitate/9-decembrie-calendarul-zilei-ionut-lupescu-gina-pistol-21085166",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/9decemb.jpg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-09T05:15:46.000Z"
+  },
+  {
+    "title": "Un fake de acum 11 ani a revenit pe Facebook: o fotografie din tinerețe a actualului patriarh Daniel presupus a-l avea lângă el pe fondatorul MISA, Gregorian Bivolaru. Patriarhia: ”Este un fals vechi”",
+    "link": "https://www.g4media.ro/un-fake-de-acum-11-ani-a-revenit-pe-facebook-o-fotografie-din-tinerete-a-actualului-patriarh-daniel-presupus-a-l-avea-langa-el-pe-fondatorul-misa-gregorian-bivolaru-patriarhia-este-un-fal.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/12/fake.jpg.jpeg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-09T05:14:42.000Z"
+  },
+  {
+    "title": "Dan Dungaciu respinge acuzațiile lui Kelemen Hunor pe tema separatismului: Am vorbit despre separatism politic, nu despre secesiune teritorială",
+    "link": "https://www.cotidianul.ro/dan-dungaciu-respinge-acuzatiile-lui-kelemen-hunor-pe-tema-separatismului-am-vorbit-despre-separatism-politic-nu-despre-secesiune-teritoriala/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-09T05:13:38.000Z"
+  },
+  {
+    "title": "Adevărul despre vinul fiert de la târgurile de Crăciun. Costă 19 lei, dar este „îndoit” cu apă",
+    "link": "https://www.gandul.ro/actualitate/adevarul-despre-vinul-fiert-de-la-targurile-de-craciun-costa-19-lei-dar-este-indoit-cu-apa-21085458",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/1-main-7-1280x731.jpg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-09T05:13:35.000Z"
+  },
+  {
+    "title": "Incendiu de amploare în Sectorul 2 al Capitalei. Flăcările au cuprins acoperișurile a două clădiri, pe o suprafață de 800 de metri pătrați",
+    "link": "https://adevarul.ro/stiri-locale/bucuresti/incendiu-de-amploare-in-sectorul-2-al-capitalei-2577622.html",
+    "image": "https://cdn.adh.reperio.news/image-d/d431b212-bedc-4ac9-aee4-5756832735f4/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-09T05:10:28.000Z"
+  },
+  {
+    "title": "Incendiu puternic în Sectorul 2 al Capitalei. Acoperișurile a două clădiri au fost cuprinse de flăcări - VIDEO",
+    "link": "https://www.realitatea.net/stiri/social/incendiu-puternic-in-sectorul-2-al-capitalei-acoperisurile-a-doua-cladiri-au-fost-cuprinse-de-flacari-video-tn0ibk",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/09/pompieri-pompier-incendiu-foto-igsufacebook-yVPBBY.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-09T05:09:33.000Z"
+  },
+  {
+    "title": "Alertă termică în București! Peste 35% dintre blocurile racordate la sistemul centralizat nu au căldură",
+    "link": "https://www.realitatea.net/stiri/social/alerta-termica-in-bucuresti-peste-35-dintre-blocurile-racordate-la-sistemul-centralizat-nu-au-caldura-pf91qn",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/temperaturra-in-calorifer-foto-marin-preda-JMStWs.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-09T05:09:05.000Z"
+  },
+  {
+    "title": "Opera Națională București intră în atmosfera sărbătorilor de iarnă cu trei spectacole",
+    "link": "https://zilesinopti.ro/2026/12/09/opera-nationala-bucuresti-sarbatori/",
+    "image": "https://zilesinopti.ro/wp-content/uploads/2026/12/1-header-Spargatorul.webp",
+    "source": "zilesinopti.ro",
+    "pubDate": "2026-12-09T05:07:52.000Z"
+  },
+  {
+    "title": "România devine dependentă de echipamentele energetice chinezești, care pot fi oprite de la distanță. Avertisment din industria românească: „Pentru China nu e suficient ca o companie să câștige”",
+    "link": "https://hotnews.ro/romania-devine-dependenta-de-echipamentele-energetice-chinezesti-care-pot-fi-oprite-de-la-distanta-avertisment-din-industria-romaneasca-pentru-china-nu-e-suficient-ca-o-companie-sa-castige-2425944",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/profimedia-1080022634-2.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-09T05:06:31.000Z"
+  },
+  {
+    "title": "Soldatul ucrainean care a rămas fără mâini, fără față și fără vedere după atacul rusesc cu drone: „Arată ca Frankenstein, dar s-a sacrificat pentru libertatea noastră”",
+    "link": "https://www.libertatea.ro/stiri/soldatul-ucrainean-care-a-ramas-fara-maini-fara-fata-si-fara-vedere-dupa-atacul-rusesc-cu-drone-qs9tgbj",
+    "image": "https://ocdn.eu/pulscms-transforms/1/05FktkpTURBXy8wZTJlZGQ2NTQyNjEzNzA1ZDA5NWY1NzlhZDFjMjNiYi5qcGeRlQMAB80EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-09T05:04:13.000Z"
+  },
+  {
+    "title": "Incendiu în București, aproape de zona Obor, la două case lipite. Focul a cuprins 800 de metri pătrați",
+    "link": "https://www.libertatea.ro/stiri/incendiu-strada-ion-maiorescu-sectorul-2-bucuresti-ys6fs26",
+    "image": "https://ocdn.eu/pulscms-transforms/1/a5KktkpTURBXy84NGZjN2I5Y2ZiNDY2YzYxMzQ5MTA0NDQxYjk1MzcwMC5qcGeRlQMACc0EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-09T05:03:03.000Z"
+  },
+  {
+    "title": "Gerul nu sperie toate animalele. Specia care poate fi văzută la grădina zoologică din Craiova și care rezistă și la -40°C",
+    "link": "https://www.digi24.ro/magazin/stil-de-viata/animale/gerul-nu-sperie-toate-animalele-specia-care-poate-fi-vazuta-la-gradina-zoologica-din-craiova-si-care-rezista-si-la-40c-4067959",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExODM3MF8zMTE4/MzcwX2dlci1sYS16b28uanBnJmhhc2g9/MGZkZjhhY2RiZjdmZWM1MmI5OTRmNjMyNjBlYjhjNzQ=.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-09T05:00:58.000Z"
+  },
+  {
+    "title": "MUZICĂ NOUĂ | Ce ascultăm în luna decembrie 2026",
+    "link": "https://zilesinopti.ro/2026/12/09/muzica-noua-decembrie-2026/",
+    "image": "https://zilesinopti.ro/wp-content/uploads/2026/12/Good-Weather-for-Immaculate-Conception-de-Alanis-Morissette.webp",
+    "source": "zilesinopti.ro",
+    "pubDate": "2026-12-09T05:00:57.000Z"
+  },
+  {
+    "title": "De ce China cumpără aur în cantități uriașe, deși prețul s-a prăbușit. Doar două țări au acum rezerve mai mari decât ale Beijingului",
+    "link": "https://www.digi24.ro/stiri/externe/de-ce-china-cumpara-aur-in-cantitati-uriase-desi-pretul-s-a-prabusit-doar-doua-tari-au-acum-rezerve-mai-mari-decat-ale-beijingului-4071133",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExODQ2OV8zMTE4/NDY5X3Byb2ZpbWVkaWEtMDMyMDc5OTU2/MC5qcGcmaGFzaD1jY2Q1MjI0YzM1YzQzODZjNmIyNjg2NDlhYTBmMjRhYg==.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-09T05:00:56.000Z"
+  },
+  {
+    "title": "Buncărele rusești sunt „curățate” cu drone-kamikaze terestre trimise de ucraineni. „Rezultat: ocupanți uciși și răniți” VIDEO",
+    "link": "https://www.digi24.ro/stiri/externe/buncarele-rusesti-sunt-curatate-cu-drone-kamikaze-terestre-trimise-de-ucraineni-rezultat-ocupanti-ucisi-si-raniti-video-4070761",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjQl/MkYwNSUyRjA1JTJGMTk2NzU2Nl8xOTY3/NTY2X3NvbGRhdGktcnVzaS5qcGcmaGFz/aD01NTFhMjZjZDhlMzdhZDc5MTZlYTM3MTk2NWVhZGVmMw==.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-09T05:00:55.000Z"
+  },
+  {
+    "title": "Rutte avertizează că AI ar putea sparge sistemele de criptare ale NATO. Secretele Alianței, în pericol",
+    "link": "https://www.digi24.ro/stiri/externe/rutte-avertizeaza-ca-ai-ar-putea-sparge-sistemele-de-criptare-ale-nato-secretele-aliantei-in-pericol-4070781",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMCUyRjE0JTJGMzAxMzExN18zMDEz/MTE3X3Byb2ZpbWVkaWEtMTEzOTgxNTY0/OS5qcGcmaGFzaD02MTIwYTc1NmFiYTFjZjM3OTgwZTJlODI4MmQ3YjFjZg==.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-09T05:00:54.000Z"
+  },
+  {
+    "title": "Impozitul pe salariu în 2027. Ce angajați pot încasa mai mulți bani și ce acte trebuie să depună",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/impozitul-pe-salariu-in-2027-ce-angajati-pot-incasa-mai-multi-bani-si-ce-acte-trebuie-sa-depuna-4070857",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExODI4OV8zMTE4/Mjg5X0ltcG96aXQtcGUtc2FsYXJpdV8t/R2V0dHktSW1hZ2VzLmpwZyZoYXNoPTIz/MGQzYTAzZDU0NWMzYjFlMjU0OWMyOGRkMmMyMzAx.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-09T05:00:49.000Z"
+  },
+  {
+    "title": "Vecinul a montat o cameră de supraveghere care filmează și ușa apartamentului tău: Ce drepturi ai, potrivit legii",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/vecinul-a-montat-o-camera-de-supraveghere-care-filmeaza-si-usa-apartamentului-tau-ce-drepturi-ai-potrivit-legii-4070923",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExODI1NF8zMTE4/MjU0X0NhbWVyZS1kZS1zdXByYXZlZ2hl/cmUtbGEtYmxvY18tU3Vyc2EtRm90by1H/ZXR0eS1JbWFnZXMuanBnJmhhc2g9MTYy/NzdiNmU5Zjk0YTU5ZmM0MTlmNzgzOGU2MGM0NGY=.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-09T05:00:48.000Z"
+  },
+  {
+    "title": "Cine este Mike Waltz, noul secretar de presă al Casei Albe. Donald Trump își reorganizează echipa de comunicare",
+    "link": "https://www.digi24.ro/stiri/externe/sua/cine-este-mike-waltz-noul-secretar-de-presa-al-casei-albe-donald-trump-isi-reorganizeaza-echipa-de-comunicare-4070743",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExNzkyMV8zMTE3/OTIxX3Byb2ZpbWVkaWEtMTE1NzY4MDM5/My5qcGcmaGFzaD04NDdkYjYyYzNhMzIzZmQ2OWNlY2Y0MjFkOWI2NDRhNg==.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-09T05:00:47.000Z"
+  },
+  {
+    "title": "Un turn de 86 de etaje cu numele lui Donald Trump va fi construit în Vietnam. Zgârie-norul va deveni cea mai înaltă clădire din Hanoi",
+    "link": "https://www.digi24.ro/stiri/externe/mapamond/un-turn-de-86-de-etaje-cu-numele-lui-donald-trump-va-fi-construit-in-vietnam-zgarie-norul-va-deveni-cea-mai-inalta-cladire-din-hanoi-4070711",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA4JTJGMzExNzgzM18zMTE3/ODMzX0dldHR5SW1hZ2VzLTY0NjUzNzQ2/Ni5qcGcmaGFzaD0xNzVjZjI4OTY1NTNjMTk1YzlmOWUzM2QwMTc3MmY5MQ==.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-09T05:00:45.000Z"
+  },
+  {
+    "title": "George Simion anunță când ar putea deveni Călin Georgescu președinte. „Este un luptător/Toate aceste nenorociri se vor opri”",
+    "link": "https://www.gandul.ro/ai-aflat/george-simion-anunta-cand-ar-putea-deveni-calin-georgescu-presedinte-este-un-luptator-toate-aceste-nenorociri-se-vor-opri-21084967",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-08-192146-1280x736.png",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-09T05:00:38.000Z"
+  },
+  {
+    "title": "Deșeurile transportate ilegal în România vor fi trimise înapoi. Ministerul Mediului pregătește controale",
+    "link": "https://www.cotidianul.ro/deseurile-transportate-ilegal-in-romania-vor-fi-trimise-inapoi-ministerul-mediului-pregateste-controale/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2026/12/935784317_1178971891167278_2276983150061499370_n.jpg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-09T05:00:38.000Z"
+  },
+  {
+    "title": "Șoferia devine tot mai scumpă în România. Tertipul la care apelează șoferii din București și Ilfov ca să reducă din cheltuieli",
+    "link": "https://www.digi24.ro/stiri/soferia-devine-tot-mai-scumpa-in-romania-tertipul-la-care-apeleaza-soferii-din-bucuresti-si-ilfov-ca-sa-reduca-din-cheltuieli-4068005",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjA2JTJGMzExMzIwNF8zMTEz/MjA0X0dldHR5SW1hZ2VzLTIyNjAwMjIz/OTQtMS5qcGcmaGFzaD1iZGRjOTNhOTgwNWZjODZhMGM5ZDA5OTJlMjY2NGRhYQ==.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-09T05:00:33.000Z"
+  },
+  {
+    "title": "Petrecerea de final de an organizată în birou: cum faci loc pentru toată echipa",
+    "link": "https://zilesinopti.ro/2026/12/09/petrecerea-final-de-an-organizata-birou/",
+    "image": "https://zilesinopti.ro/wp-content/uploads/2026/11/1-header-scaune-copy.webp",
+    "source": "zilesinopti.ro",
+    "pubDate": "2026-12-09T05:00:31.000Z"
+  },
+  {
+    "title": "Fotografia de Crăciun a familiei regale din Monaco a stârnit critici dure: „Revoltător!”",
+    "link": "https://www.libertatea.ro/stiri/fotografia-de-craciun-a-familiei-regale-din-monaco-a-starnit-critici-dure-2yqrydv",
+    "image": "https://ocdn.eu/pulscms-transforms/1/kw_ktkpTURBXy9iYTY1NzZlN2NiYTA0YmQ1OWZiNjA4YzcxMTA5MzJhYS5qcGeRlQMAB80EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-09T05:00:08.000Z"
+  },
+  {
     "title": "Ce condiții trebuie să îndeplinească spitalele pentru a deveni „strategice”. Cel puțin 10 săli de operație, ATI performant și limite pentru reinternări",
     "link": "https://jurnalul.ro/stiri/social/spitale-strategice-conditii-cel-putin-10-sali-de-operatie-ati-performant-si-limite-pentru-reinternari-1051595.html",
     "image": "https://jurnalul.ro/thumbs/landscape/2026/12/09/spitale-strategice-conditii-cel-putin-10-sali-de-operatie-ati-performant-si-limite-pentru-reinternari-19039245.jpg",
     "source": "jurnalul.ro",
     "pubDate": "2026-12-09T05:00:01.000Z"
+  },
+  {
+    "title": "Snoop: AEP a decis confiscarea celor 2 milioane de euro dați de PNL pentru panourile cu Nicolae Ciucă și cartea „Un ostaș în slujba țării”",
+    "link": "https://hotnews.ro/snoop-aep-a-decis-confiscarea-celor-2-milioane-de-euro-dati-de-pnl-pentru-panourile-cu-nicolae-ciuca-si-cartea-un-ostas-in-slujba-tarii-2426144",
+    "image": "https://hotnews.ro/wp-content/uploads/2024/08/Afise-Nicolae-Ciuca.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-09T04:59:26.000Z"
   },
   {
     "title": "Tribunalul Bucureşti analizează cererea senatoarei Nicoleta Pauliuc, care a contestat decizia prin care PNL a exclus-o din grupul parlamentar / Pauliuc face parte din grupul puciștilor",
@@ -21,6 +476,13 @@
     "pubDate": "2026-12-09T04:56:39.000Z"
   },
   {
+    "title": "Părinții ministrului Agriculturii fac afaceri imobiliare cu o familie conectată la banii pentru irigații și pentru fermieri. Reacția lui Florin Barbu: „Să menționați toate vânzările de terenuri!”",
+    "link": "https://www.libertatea.ro/stiri/regii-irigatiilor-parintii-ministrului-agriculturii-fac-afaceri-imobiliare-cu-o-familie-conectata-la-banii-pentru-irigatii-si-pentru-fermieri-reactia-lui-florin-barbu-sa-mentionati-toate-vanzarile-de-terenuri-hk94t2n",
+    "image": "https://ocdn.eu/pulscms-transforms/1/EnQktkpTURBXy8zNTEwODFmZjYwOGE3Mjc1ZTU1YmFkODRiMjAxN2NhMS5qcGeRlQMAAM0Fd80DEw",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-09T04:55:10.000Z"
+  },
+  {
     "title": "Incendiu în Sectorul 2 al Capitalei. Pompierii intervin pentru stingerea flăcărilor care au cuprins acoperișurile a două clădiri",
     "link": "https://www.mediafax.ro/social/incendiu-in-sectorul-2-al-capitalei-pompierii-intervin-pentru-stingerea-flacarilor-care-au-cuprins-acoperisurile-a-doua-cladiri-23856513",
     "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-09-at-06-26-58-1200x900.jpeg",
@@ -28,11 +490,25 @@
     "pubDate": "2026-12-09T04:53:57.000Z"
   },
   {
+    "title": "Interviu cu liderul PSD care face planurile pentru redesenarea hărții României. Care va fi pragul de locuitori la orașe. „Nu se vor face referendumuri",
+    "link": "https://hotnews.ro/interviu-cu-liderul-psd-care-face-planurile-pentru-redesenarea-hartii-romaniei-care-va-fi-pragul-de-locuitori-la-orase-nu-se-vor-face-referendumuri-2425799",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/Benea_1.1.11.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-09T04:53:14.000Z"
+  },
+  {
     "title": "Datoria lumii explodează la un nivel istoric: 372.000 de miliarde de dolari. Guvernele și giganții AI se bat pe bani",
     "link": "https://adevarul.ro/stiri-externe/europa/datoria-lumii-explodeaza-la-un-nivel-istoric-2577620.html",
     "image": "https://cdn.adh.reperio.news/image-a/a1328250-3f7f-45d1-8418-732a3ab58d86/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
     "source": "adevarul.ro",
     "pubDate": "2026-12-09T04:51:31.000Z"
+  },
+  {
+    "title": "ANAF ia la ochi contabilii",
+    "link": "https://hotnews.ro/anaf-ia-la-ochi-contabilii-2426160",
+    "image": "https://hotnews.ro/wp-content/uploads/2025/06/profimedia-1011697108.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-09T04:49:00.000Z"
   },
   {
     "title": "Iluzia românilor din Germania care votează AfD. Ce conaționali au prins funcții importante și de ce „excepția europeană“ nu îi apără ",
@@ -77,6 +553,13 @@
     "pubDate": "2026-12-09T04:39:23.000Z"
   },
   {
+    "title": "Plicul de sub brad. Dacă dai bani cadou, dă-i cu o poveste",
+    "link": "https://hotnews.ro/plicul-de-sub-brad-daca-dai-bani-cadou-da-i-cu-o-poveste-2426152",
+    "image": "https://hotnews.ro/wp-content/uploads/2024/04/image-2023-12-9-26742893-41-brad-craciun.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-09T04:34:29.000Z"
+  },
+  {
     "title": "Provocarea zilei pe Adevărul: poți rezolva rebusul „La taifas”? Testul care îți pune la încercare vocabularul și logica",
     "link": "https://adevarul.ro/stiri-interne/societate/provocarea-zilei-pe-adevarul-poti-rezolva-rebusul-2577619.html",
     "image": "https://cdn.adh.reperio.news/image-4/47ba7e9f-8d84-47b1-bbb3-ddebefd62329/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
@@ -117,6 +600,13 @@
     "image": "https://jurnalul.ro/thumbs/landscape/2026/12/09/jean-de-meun-maestrul-rescris-romanul-trandafirului-19039215.jpg",
     "source": "jurnalul.ro",
     "pubDate": "2026-12-09T04:20:01.000Z"
+  },
+  {
+    "title": "Inflația ta nu e și inflația mea. Aceeași cifră, trei buzunare",
+    "link": "https://hotnews.ro/inflatia-ta-nu-e-si-inflatia-mea-aceeasi-cifra-trei-buzunar-2426150",
+    "image": "https://hotnews.ro/wp-content/uploads/2025/11/dreamstime_s_54809663.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-09T04:18:39.000Z"
   },
   {
     "title": "Piața imobiliară după șocul dobânzilor: românii își schimbă creditele. Cât mai costă metrul pătrat la locuințe",
@@ -1659,6 +2149,13 @@
     "pubDate": "2026-12-08T16:41:15.000Z"
   },
   {
+    "title": "“Sper să nu plecați și voi” – Campanie umanitară pentru sprijinirea lui Mihai Sarca, colecționarul teatrului românesc. Casa lui a ars într-un incendiu",
+    "link": "https://culturaladuba.ro/sper-sa-nu-plecati-si-voi-campanie-umanitara-pentru-sprijinirea-lui-mihai-sarca-colectionarul-teatrului-romanesc-casa-lui-a-ars-intr-un-incendiu/",
+    "image": "https://culturaladuba.ro/wp-content/uploads/2026/12/colectionarul-de-fluturi-scaled.jpg",
+    "source": "culturaladuba.ro",
+    "pubDate": "2026-12-08T16:36:12.000Z"
+  },
+  {
     "title": "Valeriu Munteanu (deputat AUR): ”AUR salută victoria istorică a Mitropoliei Basarabiei, după 16 ani de luptă pentru dreptate. Se rup chingile imperialismului velico-rus”",
     "link": "https://www.activenews.ro/stiri/Valeriu-Munteanu-deputat-AUR-AUR-saluta-victoria-istorica-a-Mitropoliei-Basarabiei-dupa-16-ani-de-lupta-pentru-dreptate.-Se-rup-chingile-imperialismului-velico-rus-209953",
     "image": "https://www.activenews.ro/images/articole/209953.jpeg",
@@ -1799,6 +2296,13 @@
     "pubDate": "2026-12-08T15:15:01.000Z"
   },
   {
+    "title": "Legendarul basist Marcus Miller, câștigător al două Premii Grammy, vine la Jazz in the Park în 2027",
+    "link": "https://culturaladuba.ro/legendarul-basist-marcus-miller-castigator-al-doua-premii-grammy-vine-la-jazz-in-the-park-in-2027/",
+    "image": "https://culturaladuba.ro/wp-content/uploads/2026/12/concerts-marcus-miller.jpg",
+    "source": "culturaladuba.ro",
+    "pubDate": "2026-12-08T15:09:49.000Z"
+  },
+  {
     "title": "Clujenii sunt invitați să devină ajutoarele lui Moș Crăciun: Caravana Colindelor ajunge la Iulius Mall",
     "link": "https://clujenii.ro/clujenii-sunt-invitati-sa-devina-ajutoarele-lui-mos-craciun-caravana-colindelor-ajunge-la-iulius-mall",
     "image": "https://clujenii.ro/uploads/media/7/articles/media/2026/12/iulius-mall-cluj-01-2-20261208150602-49393994e39f4db6.jpg",
@@ -1937,6 +2441,13 @@
     "image": "https://solidnews.ro/wp-content/uploads/2026/12/koc-holding-electrocasnice_AvXW9.webp",
     "source": "solidnews.ro",
     "pubDate": "2026-12-08T12:55:56.000Z"
+  },
+  {
+    "title": "Erwin Șimșensohn a câștigat concursul de management pentru Teatrul Bulandra",
+    "link": "https://culturaladuba.ro/erwin-simsensohn-a-castigat-concursul-de-management-pentru-teatrul-bulandra/",
+    "image": "https://culturaladuba.ro/wp-content/uploads/2026/12/erwin.jpg",
+    "source": "culturaladuba.ro",
+    "pubDate": "2026-12-08T12:53:38.000Z"
   },
   {
     "title": "Un Apel egal cu zero",
