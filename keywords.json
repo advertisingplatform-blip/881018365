@@ -52426,5 +52426,22 @@
         "count": 40
       }
     ]
+  },
+  {
+    "timestamp": "2026-12-09T18:51:11.212Z",
+    "keywords": [
+      {
+        "word": "euro",
+        "count": 55
+      },
+      {
+        "word": "București",
+        "count": 53
+      },
+      {
+        "word": "Bolojan",
+        "count": 47
+      }
+    ]
   }
 ]
