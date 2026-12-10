@@ -1,5 +1,467 @@
 [
   {
+    "title": "Sfântul Spiridon, 12 decembrie. Tradiții, acatist și pentru ce se roagă oamenii",
+    "link": "https://www.realitatea.net/stiri/cultura/sfantul-spiridon-12-decembrie-traditii-acatist-si-pentru-ce-se-roaga-oamenii-bsdl8p",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/sfantul-spiridon-xykBTT.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-10T18:00:15.000Z"
+  },
+  {
+    "title": "Referendumul din justiție și pretențiile salariale ale magistraților. Nicușor Dan: „Multe cereri au fost la limita moralității”",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/referendumul-din-justitie-si-pretentiile-salariale-ale-magistratilor-nicusor-dan-multe-cereri-au-fost-la-limita-moralitatii-4074357",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjUl/MkYxMiUyRjIyJTJGMjUwNjk4NF8yNTA2/OTg0X1NjcmVlbnNob3QtMjAyNS0xMi0y/Mi1hdC0xMF8xM18xMC5wbmcmaGFzaD0w/YWVhOGYyNWI2MDE4Y2U0YTliZTlmMmNhMTRkZTgxNA==.png",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-10T17:56:23.000Z"
+  },
+  {
+    "title": "Guvernul României reacționează după acuzațiile lansate de Rusia că Bucureștiul ar urmări absorbția Republicii Moldova",
+    "link": "https://www.gandul.ro/actualitate/guvernul-romaniei-reactie-acuzatii-rusia-absorbtia-republicii-moldova-21087322",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/10/dan-carbunaru.webp",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-10T17:56:09.000Z"
+  },
+  {
+    "title": "Nicușor Dan, despre Călin Georgescu: „Este un exemplu de naționalism nesănătos”. Ce spune despre George Simion",
+    "link": "https://www.mediafax.ro/politic/nicusor-dan-despre-calin-georgescu-este-un-exemplu-de-nationalism-nesanatos-ce-spune-despre-george-simion-23857853",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/09/hepta_9025979-1024x682.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-10T17:53:40.000Z"
+  },
+  {
+    "title": "Trump spune despre Eisenkot că va fi un „premier excelent” pentru Israel. Declarația președintelui american, făcută înainte de votul de încredere din cadrul Parlamentului israelian pentru noul guvern",
+    "link": "https://www.gandul.ro/politica/donald-trump-gadi-eisenkot-premier-israel-21087354",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/8142005-hepta_mediafax_foto-abacapress_hepta-scaled-e1796925306965-1280x721.jpg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-10T17:53:39.000Z"
+  },
+  {
+    "title": "Nicușor Dan explică de ce nu numește un șef civil la SRI și de ce îl menține pe Lucian Pahonțu la conducerea SPP",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-explica-de-ce-nu-numeste-un-sef-civil-la-sri-si-de-ce-il-mentine-pe-lucian-pahontu-la-conducerea-spp-4074325",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMTg2NF8zMTIx/ODY0X05pY3Vzb3JfQ290cm9jZW5pNC5q/cGcmaGFzaD0zNjNlYThiYmY3YjY2YzAzYmZmOGFhZjI4ZGNlNjNkOA==.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-10T17:51:58.000Z"
+  },
+  {
+    "title": "Președintele Nicușor Dan susține că știe de la serviciile de informații despre legăturile cu Rusia ale lui Călin Georgescu, necunoscute public: „O să le vedeți”",
+    "link": "https://www.gandul.ro/actualitate/nicusor-dan-calin-georgescu-legaturi-rusia-21087356",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/nicusor-dan-calin-georgescu-1280x720.jpeg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-10T17:50:42.000Z"
+  },
+  {
+    "title": "Cancelarul Friedrich Merz amenință cu excluderi din CDU după votul din Saxonia-Anhalt",
+    "link": "https://www.cotidianul.ro/cancelarul-friedrich-merz-ameninta-cu-excluderi-din-cdu-dupa-votul-din-saxonia-anhalt/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2026/12/friedrich-mertz.jpeg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-10T17:48:53.000Z"
+  },
+  {
+    "title": "Universitatea Craiova, în primăvara europeană, după ce a învins Kairat Almatî în Conference League",
+    "link": "https://www.digi24.ro/stiri/sport/fotbal/universitatea-craiova-in-primavara-europeana-dupa-ce-a-invins-kairat-almati-in-conference-league-4074447",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMTg4OV8zMTIx/ODg5X3VuaXZlcnNpdGF0ZWEtY3JhaW92/YS1wcm9maW1lZGlhLmpwZyZoYXNoPTcz/OTBjNjQ3NGFiMTNjMzdkMDNlZmY5ZWMyOGNlZWIy.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-10T17:48:48.000Z"
+  },
+  {
+    "title": "Elena Lasconi, despre ruptura cu fiica sa: A fost greu, foarte greu, pe mine m-a îngenuncheat",
+    "link": "https://www.mediafax.ro/politic/elena-lasconi-despre-ruptura-cu-fiica-sa-a-fost-greu-foarte-greu-pe-mine-m-a-ingenuncheat-23857803",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/untitled-design-27-1200x675.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-10T17:47:33.000Z"
+  },
+  {
+    "title": "Nicușor Dan, dacă este mulțumit de mutarea făcută de PSD-AUR în Senat: „Un semnal prost”. De ce nu l-a sunat pe Grindeanu",
+    "link": "https://hotnews.ro/nicusor-dan-daca-este-multumit-de-mutarea-facuta-de-psd-aur-in-senat-un-semnal-prost-de-ce-nu-l-a-sunat-pe-grindeanu-2428468",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/10/INSTANT_4_COTROCENI_VICTORIA_007_INQUAM_Photos_Octav_Ganea_988b70.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-10T17:46:07.000Z"
+  },
+  {
+    "title": "Nicușor Dan critică înțelegerile PSD – AUR din Parlament: „Numirea lui Mircia Chelaru la Apărare e un semnal prost către aliații noștri” / Spune că nu are o responsabilitate și dă vina pe PNL: ”Nu suntem într-o monarhie absolută”",
+    "link": "https://www.g4media.ro/nicusor-dan-critica-intelegerile-psd-aur-din-parlament-numirea-lui-mircia-chelaru-la-aparare-e-un-semnal-prost-catre-aliatii-nostri-spune-ca-nu-are-o-responsabilitate-si.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/10/Nicusor-Dan-drapelul-steagul-tricolorul-Romaniei-scaled.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-10T17:46:05.000Z"
+  },
+  {
+    "title": "Reacția Guvernului, după acuzațiile lansate de Moscova: ”România e cel mai mare susținător al Republicii Moldova la nivel european”",
+    "link": "https://www.realitatea.net/stiri/politica/reactia-guvernului-dupa-acuzatiile-lansate-de-moscova-romania-e-cel-mai-mare-sustinator-al-republicii-moldova-la-nivel-european-6nmwx8",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/09/guvernul-romaniei-foto-profimedia-H5c7Du.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-10T17:45:37.000Z"
+  },
+  {
+    "title": "Președintele Nicușor Dan a numit-o pe actrița Natalie Ester în Consiliul de conducere al Institutului Cultural Român ",
+    "link": "https://jurnalul.ro/stiri/observator/nicusor-dan-numeste-natalie-ester-conducere-icr-1051795.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/10/nicusor-dan-numeste-natalie-ester-conducere-icr-19039597.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-10T17:45:01.000Z"
+  },
+  {
+    "title": "Cristina Dumitrescu și Dumitrina Mitrea (parlamentari AUR): „Dosarul Tezaurului românesc aflat în Rusia are nevoie de unitate românească și susținere între grupurile politice din APCE”",
+    "link": "https://www.mediafax.ro/comunicate/cristina-dumitrescu-si-dumitrina-mitrea-parlamentari-aur-dosarul-tezaurului-romanesc-aflat-in-rusia-are-nevoie-de-unitate-romaneasca-si-sustinere-intre-grupurile-politice-din-apce-23857826",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/cristina-dumitrescu-si-dumitrina-mitrea-1200x900.jpeg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-10T17:44:47.000Z"
+  },
+  {
+    "title": "Putin îi promite lui Zelenski că va fi în siguranță dacă vine să negocieze pacea la Moscova",
+    "link": "https://hotnews.ro/putin-ii-promite-lui-zelenski-ca-va-fi-in-siguranta-daca-vine-sa-negocieze-pacea-la-moscova-2428411",
+    "image": "https://hotnews.ro/wp-content/uploads/2025/12/vladimir-putin-profimedia.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-10T17:43:16.000Z"
+  },
+  {
+    "title": "Legăturile necunoscute ale lui Călin Georgescu cu Rusia. Nicușor Dan are informații de la servicii: ce va dezvălui raportul",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/legaturile-necunoscute-ale-lui-calin-georgescu-cu-rusia-nicusor-dan-are-informatii-de-la-servicii-ce-va-dezvalui-raportul-4074237",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMTU0MV8zMTIx/NTQxX3Bob3RvLWNvbGxhZ2VfcG5nLTIw/MjYtMTItMTBUMTcwMjQ5XzY3Mi5wbmcm/aGFzaD0yOGQ0MWQ3YzQ0NTU5MjQ5ZGNjOTRhMzUzZDdjODExOA==.png",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-10T17:41:16.000Z"
+  },
+  {
+    "title": "Nicușor Dan: „Călin Georgescu e un exemplu de naționalism nesănătos”. Ce argumente a invocat președintele României",
+    "link": "https://www.gandul.ro/actualitate/nicusor-dan-calin-georgescu-e-un-exemplu-de-nationalism-nesanatos-ce-argumente-a-invocat-presedintele-romaniei-21087346",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/whatsapp-image-2026-12-10-at-19-26-03-4.jpeg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-10T17:38:01.000Z"
+  },
+  {
+    "title": "Nicușor Dan, despre episodul Adrian Veștea: Am un mandat pentru România. Am încercat să previn criza",
+    "link": "https://www.mediafax.ro/stirile-zilei/nicusor-dan-despre-episodul-adrian-vestea-am-un-mandat-pentru-romania-am-incercat-sa-previn-criza-23857823",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/original_nominalizare_adrian_vestea-1-scaled-1-1200x779.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-10T17:37:52.000Z"
+  },
+  {
+    "title": "Fiul lui Tudorel Toader a vrut să iasă din arestul la domiciliu pentru a-și schimba buletinul, deși expiră abia în 2031. Ce i-au reproșat judecătorii",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/fiul-lui-tudorel-toader-a-vrut-sa-iasa-din-arestul-2578150.html",
+    "image": "https://cdn.adh.reperio.news/image-9/92b33e2f-52c5-4849-9005-ae681f9fd448/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-10T17:37:42.000Z"
+  },
+  {
+    "title": "Un ieșean a rămas fără permis după ce a refuzat evaluarea psihiatrică cerută de polițiști / Avea aviz de la o clinică privată fără să fie consultat",
+    "link": "https://www.g4media.ro/un-iesean-a-ramas-fara-permis-dupa-ce-a-refuzat-evaluarea-psihiatrica-ceruta-de-politisti-avea-aviz-de-la-o-clinica-privata-fara-sa-fie-consultat.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/03/dreamstime_m_38761942.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-10T17:37:04.000Z"
+  },
+  {
+    "title": "Cafeaua nefiltrată poate crește colesterolul „rău”. Ce se întâmplă în organism",
+    "link": "https://www.realitatea.net/stiri/sanatate/cafeaua-nefiltrata-poate-creste-colesterolul-rau-ce-se-intampla-in-organism-44mfcd",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/10/cafea-FQBxG5.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-10T17:37:01.000Z"
+  },
+  {
+    "title": "Universitatea Craiova, cu un pas în primăvara europeană după ce a trecut la scor de neprezentare de Kairat Almatî",
+    "link": "https://www.libertatea.ro/sport/kairat-almati-universitatea-craiova-0-3-conference-league-oltenii-au-10-puncte-calificare-primavara-europeana-g09crxh",
+    "image": "https://ocdn.eu/pulscms-transforms/1/UygktkpTURBXy84Y2JlNmJkN2JjZmRjMGQxZjY4OTljNGRmZDI2MmEyOC5qcGeRlQMAB80EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-10T17:35:16.000Z"
+  },
+  {
+    "title": "Președintele Nicușor Dan: Am primit două mandate, în primul tur și în al doilea tur, unul de reformă și altul de stabilitate. Nu am spus că voi lupta cu PSD, ci că voi colabora cu forţele pro-occidentale. La conducerea parchetelor au venit oameni competenți.",
+    "link": "https://www.biziday.ro/378726-2/?utm_source=rss&utm_medium=rss&utm_campaign=378726-2",
+    "image": "https://cdn.biziday.ro/wp-content/themes/biziday/images/logo.svg",
+    "source": "www.biziday.ro",
+    "pubDate": "2026-12-10T17:34:01.000Z"
+  },
+  {
+    "title": "Cercetători importanți, implicaţi într-un proiect militar experimental, au fost uciși în explozia de la centrul nuclear Sarov din Rusia",
+    "link": "https://www.libertatea.ro/stiri/explozia-de-la-centrul-nuclear-sarov-cercetatori-importanti-implicati-intr-un-proiect-militar-experimental-au-fost-ucisi-6jw3tkp",
+    "image": "https://ocdn.eu/pulscms-transforms/1/823ktkpTURBXy9mNDI5OTAzOGQ3MzQyMTA0NjEyOTFhYWQ1NTUwZDkwZS5qcGeRlQMAI80FeM0DEw",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-10T17:33:56.000Z"
+  },
+  {
+    "title": "VIDEO &#124; Jurnal de șantier pe Magistrala M6, metroul spre Otopeni. Lucrările sunt gata în proporție de peste 80% pe secțiunea sud și peste 38% pe secțiunea nord",
+    "link": "https://b365.ro/video-jurnal-de-santier-pe-magistrala-m6-metroul-spre-otopeni-lucrarile-sunt-gata-in-proportie-de-peste-80-pe-sectiunea-sud-si-peste-38-pe-sectiunea-nord-632214/",
+    "image": "https://b365.ro/wp-content/uploads/2026/12/m6-3.jpg",
+    "source": "b365.ro",
+    "pubDate": "2026-12-10T17:33:41.000Z"
+  },
+  {
+    "title": "Președintele Nicușor Dan explică colaborarea cu PSD: „Nu am zis că voi lupta cu ei. Am primit două mandate de la populație. Pe primul l-am făcut”",
+    "link": "https://www.libertatea.ro/stiri/icusor-dan-explicatii-guvern-psd-minoritar-raport-anulare-alegeri-live-text-719zd1q",
+    "image": "https://ocdn.eu/pulscms-transforms/1/eisktkpTURBXy8yYWRjNjY0NTQzYmFiNjZjMDc2MmU3OGRjMGUwM2Y3NC5wbmeRlQMAB80EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-10T17:33:30.000Z"
+  },
+  {
+    "title": "Paul al României, o nouă încercare de a evita extrădarea. Avocații contestă expertiza medicală care a decis că starea lui de sănătate permite transferul",
+    "link": "https://www.gandul.ro/actualitate/paul-al-romaniei-o-noua-incercare-de-a-evita-extradarea-in-romania-21087296",
+    "image": "https://www.gandul.ro/wp-content/uploads/2024/04/paul-de-romania.jpg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-10T17:32:16.000Z"
+  },
+  {
+    "title": "Joacă AUR și PSD la ruletă securitatea României?",
+    "link": "https://adevarul.ro/blogurile-adevarul/joaca-aur-si-psd-la-ruleta-securitatea-romaniei-2578154.html",
+    "image": "https://cdn.adh.reperio.news/image-8/8f633717-a3a0-43ef-a699-bcac40332dc4/index.webp?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-10T17:32:05.000Z"
+  },
+  {
+    "title": "Universitatea Craiova bate pas de defilare în Conference League. Victorie la scor cu Kairat Almaty și calificare în primăvară",
+    "link": "https://jurnalul.ro/sport/fotbal-international/universitatea-craiova-bate-pas-de-defilare-in-conference-league-victorie-la-scor-cu-kairat-almaty-si-calificare-in-primavara-1051812.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/10/universitatea-craiova-bate-pas-de-defilare-in-conference-league-victorie-la-scor-cu-kairat-almaty-si-calificare-in-primavara-19039630.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-10T17:31:00.000Z"
+  },
+  {
+    "title": "Ce a cântărit, de fapt, în votul din turul al doilea? Nicușor Dan: George Simion reprezenta „o amenințare de securitate și economie”",
+    "link": "https://www.cotidianul.ro/ce-a-cantarit-de-fapt-in-votul-din-turul-al-doilea-nicusor-dan-george-simion-reprezenta-o-amenintare-de-securitate-si-economie/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2026/12/nicusor-dan-interviu-digi24.jpg.jpg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-10T17:30:55.000Z"
+  },
+  {
+    "title": "Alexandru Nazare trage un semnal de alarmă: Datoria publică a ajuns la un prag critic, aproape 59% din PIB",
+    "link": "https://jurnalul.ro/stiri/observator/alexandru-nazare-datoria-publica-a-ajuns-la-un-prag-critic-aproape-1051776.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/10/alexandru-nazare-datoria-publica-a-ajuns-la-un-prag-critic-aproape-19039570.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-10T17:30:01.000Z"
+  },
+  {
+    "title": "Condamnare cu executare pentru inculpatul Sacagiu de la Runcu",
+    "link": "https://www.gorjonline.ro/condamnare-cu-executare-pentru-inculpatul-sacagiu-de-la-runcu/",
+    "image": "https://www.gorjonline.ro/wp-content/uploads/2026/12/IMG_1908.jpeg",
+    "source": "www.gorjonline.ro",
+    "pubDate": "2026-12-10T17:29:07.000Z"
+  },
+  {
+    "title": "Pașapoartele liderilor mondiali și ale altor milioane de persoane au fost expuse online din cauza unor vulnerabilități informatice. Datele lui Sam Altman, Emmanuel Macron, António Costa sau ale președintelui Germaniei au ajuns pe internet",
+    "link": "https://www.gandul.ro/international/datele-din-pasapoartele-liderilor-mondiali-expuse-pe-internet-21087306",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/macron-pasaport-jpg-1280x720.jpeg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-10T17:28:19.000Z"
+  },
+  {
+    "title": "Digitalizare la STB: Cum va scădea timpul de așteptare în stațiile din București",
+    "link": "https://adevarul.ro/stiri-interne/digitalizare-la-stb-cum-va-scadea-timpul-de-2578151.html",
+    "image": "https://cdn.adh.reperio.news/image-1/19be9d38-7d1f-47bf-bb6a-b366ce45e165/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26c%3D0.002%252C0%252C0.998%252C0.874%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-10T17:26:12.000Z"
+  },
+  {
+    "title": "Fără taxă turistică pentru studenți / USR București cere eliminarea plății de 300 de lei pe lună pentru cei cazați la privat",
+    "link": "https://www.g4media.ro/fara-taxa-turistica-pentru-studenti-usr-bucuresti-cere-eliminarea-platii-de-300-de-lei-pe-luna-pentru-cei-cazati-la-privat.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2019/09/chei-apartament-casa-pexels.jpeg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-10T17:25:55.000Z"
+  },
+  {
+    "title": "Universitatea Craiova a câștigat categoric în Kazahstan, în Conference League, și s-a calificat în primăvara europeană",
+    "link": "https://www.mediafax.ro/sport/universitatea-craiova-a-castigat-categoric-in-kazahstan-in-conference-league-si-s-a-calificat-in-primavara-europeana-23857814",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8169223-mediafax_foto-remus_badea-1200x800.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-10T17:25:39.000Z"
+  },
+  {
+    "title": "Tzancă Uraganu și Costel Biju neagă că au fost șantajați de frații Cămătaru: „Dacă vă spun că nu am fost parte vătămată!”",
+    "link": "https://hotnews.ro/tzanca-uraganu-si-costel-biju-neaga-ca-au-fost-santajati-de-fratii-camataru-ei-sunt-ca-si-familia-mea-2428407",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/2026-12-07-2.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-10T17:25:00.000Z"
+  },
+  {
+    "title": "Cum răspunde Nicușor Dan acuzațiilor că face jocul PSD: „Mandatul pe care l-am primit a fost să nu aruncăm România în aer”",
+    "link": "https://www.mediafax.ro/politic/cum-raspunde-nicusor-dan-acuzatiilor-ca-face-jocul-psd-mandatul-pe-care-l-am-primit-a-fost-sa-nu-aruncam-romania-in-aer-23857817",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/8170379-mediafax_foto-alexandru_dobre-1024x683.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-10T17:24:17.000Z"
+  },
+  {
+    "title": "Nicușor Dan: „La conducerea parchetelor au venit oameni foarte competenți care au schimbat în bine modul de lucru”",
+    "link": "https://www.g4media.ro/nicusor-dan-isi-apara-bilantul-pe-justitie-la-conducerea-parchetelor-au-venit-oameni-foarte-competenti-care-au-schimbat-in-bine-modul-de-lucru.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/06/Nicusor-Dan-1-scaled-e1782827565798.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-10T17:21:24.000Z"
+  },
+  {
+    "title": "Nicușor Dan răspunde acuzațiilor conform cărora ar face jocurile PSD. Președintele susține că au fost alimentate de echidistanța lui față de partidele „prooccidentale”",
+    "link": "https://www.gandul.ro/actualitate/nicusor-dan-raspunde-acuzatiilor-conform-carora-ar-face-jocurile-psd-presedintele-sustine-ca-au-fost-alimentate-de-echidistanta-lui-fata-de-partidele-prooccidentale-21087325",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-10-at-19-14-30-1280x530.png",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-10T17:20:42.000Z"
+  },
+  {
+    "title": "STB renunță la foile de parcurs scrise de mână! Ce se schimbă din 10 decembrie pentru autobuze, tramvaie și troleibuze",
+    "link": "https://jurnalul.ro/bani-afaceri/economia/stb-foi-de-parcurs-electronice-autobuze-tramvaie-troleibuze-1051811.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/10/stb-foi-de-parcurs-electronice-autobuze-tramvaie-troleibuze-19039629.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-10T17:20:00.000Z"
+  },
+  {
+    "title": "Ion Cristoiu chestionează decizia Patriarhului Daniel de a-i decora pe judecătorii CCR: „Ce a făcut Curtea Constituțională pentru Patriarhie?”",
+    "link": "https://www.gandul.ro/emisiuni/marius-tuca-show/ion-cristoiu-decizia-patriarhului-daniel-de-a-i-decora-pe-judecatorii-ccr-21087245",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/10.png",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-10T17:16:35.000Z"
+  },
+  {
+    "title": "Ai observat mucegai în ghivecele plantelor de apartament? Un condiment banal  se presară pe pământ. Rezultatele sunt uimitoare",
+    "link": "https://jurnalul.ro/timp-liber/casa/observat-mucegai-ghivece-plante-apartament-condiment-banal-presara-pamant-rezultatele-sunt-uimitoare-1051774.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/10/observat-mucegai-ghivece-plante-apartament-condiment-banal-presara-pamant-rezultatele-sunt-uimitoare-19039569.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-10T17:15:01.000Z"
+  },
+  {
+    "title": "Rezultate LOTO: Numerele extrase joi la Loto 6/49, Noroc, Joker, Noroc Plus, Loto 5/40 și Super Noroc",
+    "link": "https://hotnews.ro/rezultatele-loto-6-din-49-din-10-decembrie-2026-2427543",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/02/rezultate-loto-6-din-49-26-februarie-2026.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-10T17:15:00.000Z"
+  },
+  {
+    "title": "Culisele crizei politice. Pe cine dă vina Nicușor Dan și ce semnal transmite aliaților României înțelegerea PSD-AUR din Parlament",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/culisele-crizei-politice-pe-cine-da-vina-nicusor-dan-si-ce-semnal-transmite-aliatilor-romaniei-intelegerea-psd-aur-din-parlament-4074331",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjAzJTJGMzA5NzYwN18zMDk3/NjA3X2MyZzlOMlZtTkRrNFpEVTFNbUk0/T1dNMU16VmtZemt3T1dVd09XUXdNbUl6/TXpFX3RodW1iXy5qcGcmaGFzaD0zNTVl/MTE4MWIxYjZiNTAyNjAzYmM1Yzg4MjE3YjZjZQ==.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-10T17:14:01.000Z"
+  },
+  {
+    "title": "Victor Ponta, prezent la Conferința Națională a Camerei de Comerț și Industrie România-China, alături de Viorica Dăncilă și Emil Constantinescu: „«Orbii» și scandalagiii nu o să înțeleagă niciodată!”",
+    "link": "https://www.gandul.ro/actualitate/victor-ponta-conferinta-romania-china-21087284",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/victor-ponta-1-1280x862.jpg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-10T17:11:50.000Z"
+  },
+  {
+    "title": "Ilie Bolojan: Formulele de reorganizare teritorială trebuie să genereze factori de dezvoltare",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/ilie-bolojan-formulele-de-reorganizare-teritoriala-trebuie-sa-genereze-factori-de-dezvoltare-4074413",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMTg0M18zMTIx/ODQzX2lsaWUtYm9sb2phbi1wcm9maW1l/ZGlhLTEuanBnJmhhc2g9YzNmNWIzZTlhMmU2NWExYmM0MmQ3NmMyZWI5MDY0NzM=.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-10T17:11:38.000Z"
+  },
+  {
+    "title": "Unul dintre cele mai lungi viaducte de autostradă din România se deschide în decembrie: cum arată structura de la Suplacu de Barcău din A3",
+    "link": "https://www.libertatea.ro/stiri/viaductul-suplacu-de-barcau-bihor-autostrada-transilvania-a3-deschidere-decembrie-2026-doua-decenii-asteptare-bechtel-jsc20tt",
+    "image": "https://ocdn.eu/pulscms-transforms/1/B_XktkpTURBXy82YTlkNzk3MWZiYWEyYTNlZDRjOTNhNmZkY2Q4ZmJhZC5qcGeRlQMAB80EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-10T17:10:40.000Z"
+  },
+  {
+    "title": "Schimbare majoră anunțată de un cunoscut post de radio din România",
+    "link": "https://hotnews.ro/schimbare-majora-a-unui-cunoscut-post-de-radio-din-romania-2428410",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/profimedia-0426322954.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-10T17:08:26.000Z"
+  },
+  {
+    "title": "Kodak reia producția de microfilme pentru a ne salva de ”apocalipsa IA” / Tehnologia analogică e imună la atacurile cibernetice",
+    "link": "https://www.g4media.ro/kodak-reia-productia-de-microfilme-pentru-a-ne-salva-de-apocalipsa-ia-tehnologia-analogica-e-imuna-la-atacurile-cibernetice.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2025/08/profimedia-1029084834.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-10T17:08:20.000Z"
+  },
+  {
+    "title": "Stații de încărcare pentru mașini electrice pe autostrăzi și drumuri naționale. Investiție de 57 de milioane de lei",
+    "link": "https://www.realitatea.net/stiri/social/statii-de-incarcare-pentru-masini-electrice-pe-autostrazi-si-drumuri-nationale-investitie-de-57-de-milioane-de-lei-oxvhep",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/statie-de-incarcare-KKwAXo.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-10T17:07:56.000Z"
+  },
+  {
+    "title": "Premiul Nobel pentru Pace 2026 a fost înmânat judecătoarei Navi Pillay. Fosta șefă ONU pentru drepturile omului a luptat împotriva apartheidului",
+    "link": "https://www.cotidianul.ro/premiul-nobel-pentru-pace-2026-a-fost-inmanat-judecatoarei-navi-pillay-fosta-sefa-onu-pentru-drepturile-omului-a-luptat-impotriva-apartheidului/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2026/12/Nobel-Pace-Navi-Pillay.png",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-10T17:07:22.000Z"
+  },
+  {
+    "title": "România pierde o parte importantă din forța de muncă. Cum ar putea crește numărul angajaților",
+    "link": "https://adevarul.ro/economie/romania-pierde-o-parte-importanta-din-forta-de-2574048.html",
+    "image": "https://cdn.adh.reperio.news/image-c/cc3c62d2-34a9-4a91-a72f-3f4247448331/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-10T17:06:25.000Z"
+  },
+  {
+    "title": "Un şofer beat a acroşat trei maşini parcate, după care a lovit cu autoturismul un poliţist care îi ceruse să oprească",
+    "link": "https://www.libertatea.ro/stiri/sofer-baut-in-bucuresti-retinut-dupa-ce-a-lovit-un-politist-si-sapte-masini-in-intersectia-calea-ferentari-calea-rahovei-rqy6hq9",
+    "image": "https://ocdn.eu/pulscms-transforms/1/JBrktkpTURBXy82M2Y5NWFjMWM2ZThiNmUzYWYyOTVhMWU4YzExNzZmNC5qcGeRlQMAJM0EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-10T17:05:55.000Z"
+  },
+  {
+    "title": "Explozie la un complex nuclear secret din Rusia: șase morți, printre care doi cercetători de top ai lui Putin",
+    "link": "https://adevarul.ro/stiri-externe/rusia/doi-dintre-cei-mai-importanti-oameni-de-stiinta-ai-2578149.html",
+    "image": "https://cdn.adh.reperio.news/image-1/165f1331-9d0c-4826-b7ea-da9d847e5005/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-10T17:05:52.000Z"
+  },
+  {
+    "title": "Datoria publică a României a depășit 1.100 de miliarde de lei. Statul va plăti 60 de miliarde de lei doar pe dobânzi în 2026",
+    "link": "https://www.cotidianul.ro/datoria-publica-a-romaniei-a-depasit-1-100-de-miliarde-de-lei-statul-va-plati-60-de-miliarde-de-lei-doar-pe-dobanzi-in-2026/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2026/02/Alexandru-Nazare.jpg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-10T17:04:40.000Z"
+  },
+  {
+    "title": "Elena Lasconi dezvăluie că nu l-a votat pe Nicușor Dan în turul al doilea al prezidențialelor din 2025, deși l-a susținut public",
+    "link": "https://www.mediafax.ro/politic/elena-lasconi-dezvaluie-ca-nu-l-a-votat-pe-nicusor-dan-in-turul-al-doilea-al-prezidentialelor-din-2025-desi-l-a-sustinut-public-23857806",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8006639-mediafax_foto-andreea_alexandru-1200x800.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-10T17:04:10.000Z"
+  },
+  {
+    "title": "Laura Vicol, atac la adresa Ioanei Dogioiu: ”Indemnizația pentru creșterea copilului este un drept. Nu e nicio pomană”",
+    "link": "https://www.realitatea.net/stiri/exclusiv/laura-vicol-atac-la-adresa-ioanei-dogioiu-indemnizatia-pentru-cresterea-copilului-este-un-drept-nu-e-nicio-pomana-zpaqrz",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/11/laura-vicol-uKzmPL.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-10T17:04:00.000Z"
+  },
+  {
+    "title": "Cum a ajuns cultura română premiată în Pakistan: povestea Georgianei Costea-Glugă",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/cum-a-ajuns-cultura-romana-premiata-in-pakistan-2578144.html",
+    "image": "https://cdn.adh.reperio.news/image-4/4469d48b-92b8-47c7-9552-c91dcec80f5f/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26c%3D0%252C0.221%252C1%252C0.531%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-10T17:03:34.000Z"
+  },
+  {
+    "title": "Euro digital, programat pentru lansare în 2029 după acordul dintre statele UE și Parlamentul European",
+    "link": "https://www.cotidianul.ro/euro-digital-programat-pentru-lansare-in-2029-dupa-acordul-dintre-statele-ue-si-parlamentul-european/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-10T17:03:23.000Z"
+  },
+  {
+    "title": "Nicușor Dan, întâlniri importante la Palatul Cotroceni. Doi ambasadori își încheie misiunile diplomatice în România. Mesajul președintelui",
+    "link": "https://www.realitatea.net/stiri/politica/nicusor-dan-intalniri-importante-la-palatul-cotroceni-doi-ambasadori-isi-incheie-misiunile-diplomatice-in-romania-mesajul-presedintelui-oqktzv",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/nicusor-dan-si-ozgur-kivanc-altan-xeWJPL.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-10T17:02:44.000Z"
+  },
+  {
+    "title": "Nicușor Dan, față în față cu criticile românilor: „Echidistanța a nemulțumit”. Cum răspunde acuzațiilor că face jocul PSD",
+    "link": "https://www.digi24.ro/stiri/actualitate/politica/nicusor-dan-fata-in-fata-cu-criticile-romanilor-echidistanta-a-nemultumit-cum-raspunde-acuzatiilor-ca-face-jocul-psd-4074255",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEwJTJGMzEyMTY1Nl8zMTIx/NjU2X2VkbHByb21vLXJhdy1pbnRlcnZp/dS1uaWN1c29yLWRhbi1jb3Ryb2Nlbmkt/Y2FtLTItMTAxMjI2XzcwNzEzLmpwZyZo/YXNoPTU3MGZiMjc3NzQ1NGZjZDRkZWIzNDc0OTcxM2NhOTQz.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-10T17:01:03.000Z"
+  },
+  {
+    "title": "LIVE Nicușor Dan: Eu nu am spus că voi lupta cu PSD, ci că voi colabora cu forţe pro-occidentale ca România să nu o ia în direcţia greşită. Ce spune despre coabitarea PSD-AUR în Parlament",
+    "link": "https://hotnews.ro/live-nicusor-dan-interviu-de-final-de-an-presedintele-despre-raportul-privind-anularea-alegerilor-si-situatia-din-justitie-2428281",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/11/profimedia-1153744041.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-10T17:00:56.000Z"
+  },
+  {
+    "title": "Peter Gabriel – „o\\i” sau muzica în ritmul înțelepciunii",
+    "link": "https://zilesinopti.ro/2026/12/10/peter-gabriel-recenzie-oi-2026/",
+    "image": "https://zilesinopti.ro/wp-content/uploads/2026/12/1-peter-copy.webp",
+    "source": "zilesinopti.ro",
+    "pubDate": "2026-12-10T17:00:10.000Z"
+  },
+  {
+    "title": "Par desprinse din povești dar sunt reale! 10 așezări aflate în cele mai izolate colțuri ale lumii",
+    "link": "https://jurnalul.ro/timp-liber/calatorii/par-desprinse-povesti-dar-sunt-reale-10-asezari-cele-mai-izolate-colturi-ale-lumii-1051761.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/10/par-desprinse-povesti-dar-sunt-reale-10-asezari-cele-mai-izolate-colturi-ale-lumii-19039551.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-10T17:00:01.000Z"
+  },
+  {
     "title": "Elena Lasconi dezvăluie că PNL a încercat de două ori să o racoleze. Ce i-ar fi oferit liberalii după ce a ajuns primar",
     "link": "https://www.mediafax.ro/politic/elena-lasconi-dezvaluie-ca-pnl-a-incercat-de-doua-ori-sa-o-racoleze-ce-i-ar-fi-oferit-liberalii-dupa-ce-a-ajuns-primar-23857808",
     "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8040100-mediafax_foto-alexandru_dobre-1200x800.jpg",
@@ -21,6 +483,27 @@
     "pubDate": "2026-12-10T16:56:41.000Z"
   },
   {
+    "title": "Scandinavii curăță pilota iarna fără să pornească mașina de spălat: „Lumina soarelui are proprietăți antibacteriene naturale”",
+    "link": "https://www.libertatea.ro/stiri/cum-curata-scandinavii-pilota-iarna-fara-masina-spalat-lumina-soarelui-bacterii-51vesjy",
+    "image": "https://ocdn.eu/pulscms-transforms/1/gKKktkpTURBXy83YzAxM2I2YWIyMzBjYmY0ZGZlMTE3ZDNiYzNiMjdiNS5qcGeRlQMAB80EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-10T16:56:06.000Z"
+  },
+  {
+    "title": "Spionaj în România: un refugiat ucrainean, prins după ce a fotografiat baze militare pentru un agent rus. Ce au descoperit anchetatorii",
+    "link": "https://jurnalul.ro/stiri/observator/cetatean-ucrainean-retinut-diicot-spionaj-baze-militare-romania-1051809.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/10/cetatean-ucrainean-retinut-diicot-spionaj-baze-militare-romania-19039613.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-10T16:55:00.000Z"
+  },
+  {
+    "title": "Florin Palas: Politrucul neomarxist Vladimir Tismăneanu scrie că Noica, Radu Gyr, Marietta Sadova, Traian Herseni, Dan Botta și George Manu ar fi fost posedați! Și nu Gabriel Liiceanu, care a fost elevul ilegalistului bolșevic Henri ”Ricu” Wald",
+    "link": "https://www.activenews.ro/opinii/Florin-Palas-Politrucul-neomarxist-Vladimir-Tismaneanu-scrie-ca-Noica-Radu-Gyr-Marietta-Sadova-Traian-Herseni-Dan-Botta-si-George-Manu-ar-fi-fost-posedati-Si-nu-Gabriel-Liiceanu-care-a-fost-elevul-ilegalistului-bolsevic-Henri-Ricu-Wald-209997",
+    "image": "https://www.activenews.ro/images/articole/209997.jpeg",
+    "source": "www.activenews.ro",
+    "pubDate": "2026-12-10T16:55:00.000Z"
+  },
+  {
     "title": "Poliția spaniolă acuză Marocul de implicare în criza migratorie din Ceuta",
     "link": "https://www.mediafax.ro/externe/politia-spaniola-acuza-marocul-de-implicare-in-criza-migratorie-din-ceuta-23857798",
     "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8153259-mediafax_foto-dpa_hepta-1-1200x800.jpg",
@@ -28,11 +511,25 @@
     "pubDate": "2026-12-10T16:54:08.000Z"
   },
   {
+    "title": "Rezultate LOTO 6/49 joi 10 decembrie 2026. Numerele câștigătoare la trageri Loto 6/49, Noroc, Joker, Noroc Plus, Loto 5/40 si Super Noroc",
+    "link": "https://jurnalul.ro/stiri/observator/rezultate-loto-6-49-joi-10-decembrie-2026-azi-1051810.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/10/rezultate-loto-6-49-joi-10-decembrie-2026-azi-19039620.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-10T16:53:00.000Z"
+  },
+  {
     "title": "Elena Lasconi, dezvăluiri despre Călin Georgescu: Voia să îl aducă pe Andrea Bocelli la Câmpulung și să reînvie ARO",
     "link": "https://www.mediafax.ro/politic/elena-lasconi-dezvaluiri-despre-calin-georgescu-voia-sa-il-aduca-pe-andrea-bocelli-la-campulung-si-sa-reinvie-aro-23857804",
     "image": "https://www.mediafax.ro/wp-content/uploads/2025/03/8024997-mediafax_foto-andreea_alexandru-1024x683.jpg",
     "source": "www.mediafax.ro",
     "pubDate": "2026-12-10T16:52:36.000Z"
+  },
+  {
+    "title": "Rezultatele Loto 6/49 din 10 decembrie 2026. Numerele câștigătoare extrase joi",
+    "link": "https://www.libertatea.ro/stiri/rezultate-loto-6-din-49-azi-10-decembrie-2026-n4hs034",
+    "image": "https://ocdn.eu/pulscms-transforms/1/VzJktkpTURBXy82MGZiZDQ5NWRkZjVmOGNhZGZkMGExOGJmYzMwNzRkNC5qcGeRlQMAJc0EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-10T16:50:41.000Z"
   },
   {
     "title": "GALERIE FOTO Academia Română a premiat-o pe Daniela Gîfu, colaboratoarea canalului antisemit și neolegionar Certitudinea, după ce a spus că analizează dacă îi mai dă premiul / Publicația i-a cerut lui Putin să ”salveze România de regimul iudeo-euro-atlantic”",
@@ -70,6 +567,13 @@
     "pubDate": "2026-12-10T16:45:48.000Z"
   },
   {
+    "title": "Atacul cibernetic asupra frigiderelor din supermarketuri. UE a identificat țara vinovată și va recurge la sancțiuni",
+    "link": "https://hotnews.ro/atacul-cibernetic-asupra-frigiderelor-din-supermarketuri-ue-a-identificat-tara-vinovata-si-va-recurge-la-sanctiuni-2428398",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/11/profimedia-1148774474.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-10T16:45:47.000Z"
+  },
+  {
     "title": "Aproape două treimi din cheltuielile Ucrainei în 2027 vor merge către apărare. Cum arată bugetul adoptat de Parlamentul ucrainean",
     "link": "https://www.gandul.ro/international/cheltuielile-ucrainei-in-2027-pentru-aparare-21087150",
     "image": "https://www.gandul.ro/wp-content/uploads/2026/12/ukraina-aparare-jpg-1280x720.jpeg",
@@ -89,6 +593,13 @@
     "image": "https://cdn.adh.reperio.news/image-b/ba9140fc-5629-4ee5-9070-41914b5a6206/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
     "source": "adevarul.ro",
     "pubDate": "2026-12-10T16:45:25.000Z"
+  },
+  {
+    "title": "Ce să pui în apa în care se fierb ouăle ca să se cureţe coaja mai uşor",
+    "link": "https://www.libertatea.ro/lifestyle/ce-sa-pui-in-apa-in-care-se-fierb-ouale-ca-sa-se-curete-coaja-mai-usor-xrpez5t",
+    "image": "https://ocdn.eu/pulscms-transforms/1/f7MktkpTURBXy9lOWI3NDg4YzUxNzQxYjg0YzRlMTk3NTVmZGU5YjI3ZC5qcGeRlQMAJc0EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-10T16:44:09.000Z"
   },
   {
     "title": "Gândul prezintă Best of Marius Tucă Show – vineri, 11 decembrie, de la ora 17.00",
@@ -140,6 +651,13 @@
     "pubDate": "2026-12-10T16:38:53.000Z"
   },
   {
+    "title": "Vaticanul apelează din nou la vedete de la Hollywood pentru un film documentar despre Iisus. „Creştinismul este un eveniment istoric”",
+    "link": "https://hotnews.ro/vaticanul-apeleaza-din-nou-la-vedete-de-la-hollywood-pentru-un-film-documentar-despre-iisus-crestinismul-este-un-eveniment-istoric-2428379",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/profimedia-1069936638.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-10T16:38:19.000Z"
+  },
+  {
     "title": "Tzancă Uraganu și Costel Biju au negat că ar fi fost șantajați de frații Cămătaru. Ce le-au spus procurorilor DIICOT: „Eu îi iubesc pe aceşti oameni”/ „Sunt ca şi familia mea”",
     "link": "https://www.gandul.ro/actualitate/tzanca-uraganu-costel-biju-au-negat-ca-au-fost-santajati-de-fratii-camataru-21087226",
     "image": "https://www.gandul.ro/wp-content/uploads/2026/12/https___www-gandul-ro_wp-content_uploads_2026_08_diicot-sursa-mediafax.webp",
@@ -168,6 +686,20 @@
     "pubDate": "2026-12-10T16:32:37.000Z"
   },
   {
+    "title": "Florin Cîțu despre rolul lui Klaus Iohannis în debarcarea sa din fruntea guvernului: „Au vrut să meargă cu PSD” ",
+    "link": "https://www.libertatea.ro/stiri/florin-citu-despre-rolul-lui-klaus-iohannis-in-debarcarea-sa-din-fruntea-guvernului-au-vrut-sa-mearga-cu-psd-d11vb46",
+    "image": "https://ocdn.eu/pulscms-transforms/1/2UcktkpTURBXy8wZDhlYjQ3ZmE2YmRkZTAzYjc4NWUxODgxOTg3ZGJmNC5qcGeRlQMAAM0LgM0GeA",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-10T16:32:06.000Z"
+  },
+  {
+    "title": "Alocări record pentru apărare în bugetul pe 2027 al Ucrainei. Două treimi din fonduri vor merge către armată",
+    "link": "https://hotnews.ro/alocari-record-pentru-aparare-in-bugetul-pe-2027-al-ucrainei-doua-treimi-din-fonduri-vor-merge-catre-armata-2428381",
+    "image": "https://hotnews.ro/wp-content/uploads/2025/08/profimedia-1029945586.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-10T16:31:58.000Z"
+  },
+  {
     "title": "Buletinul, permisul auto și diplomele de studii, direct pe telefon. Cum va funcționa portofelul digital RO Wallet",
     "link": "https://www.realitatea.net/stiri/stiinta-si-tehnologie/buletinul-permisul-auto-si-diplomele-de-studii-direct-pe-telefon-cum-va-functiona-portofelul-digital-ro-wallet-1l8zfn",
     "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/portofelul-digital-ro-wallet-SiVzFu.webp",
@@ -194,6 +726,13 @@
     "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/pexels-anete-lusina-5721005-1200x801.jpg",
     "source": "www.mediafax.ro",
     "pubDate": "2026-12-10T16:28:43.000Z"
+  },
+  {
+    "title": "Moscova vrea să desfășoare o nouă armată, de 40.000 de soldați, în Kaliningrad, susține Zelenski, după avertismentul lui Putin legat de „anexarea” exclavei",
+    "link": "https://hotnews.ro/moscova-vrea-sa-desfasoare-o-noua-armata-de-40-000-de-soldati-in-kaliningrad-sustine-zelenski-dupa-avertismentul-lui-putin-legat-de-anexarea-exclavei-2428367",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/profimedia-1037501984-2.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-10T16:23:06.000Z"
   },
   {
     "title": "STB, în insolvență cu datorii de peste 1,5 miliarde de lei. Planul de restructurare, în varianta finală",
