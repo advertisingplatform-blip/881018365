@@ -1,5 +1,439 @@
 [
   {
+    "title": "Aplicația 112 permite solicitarea ajutorului fără să vorbești. Cum funcționează apelul silențios",
+    "link": "https://www.mediafax.ro/social/aplicatia-112-permite-solicitarea-ajutorului-fara-sa-vorbesti-cum-functioneaza-apelul-silentios-23858664",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2025/04/pompieri-1024x573.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-12T08:58:58.000Z"
+  },
+  {
+    "title": "Alertă meteo de ultimă oră la Cluj! COD GALBEN de ninsori și viscol. Rafalele vor ajunge la 100 km/h",
+    "link": "https://clujenii.ro/alerta-meteo-de-ultima-ora-la-cluj-cod-galben-de-ninsori-si-viscol.-rafalele-vor-ajunge-la-100-km-h",
+    "image": "https://clujenii.ro/uploads/media/7/wp/2026/07/cluj-zapada-b1c962025d.jpg",
+    "source": "clujenii.ro",
+    "pubDate": "2026-12-12T08:55:37.000Z"
+  },
+  {
+    "title": "Explozia din Serbia s-a auzit până în România: „Zgomotul și trepidațiile au fost înfiorătoare și la 140 de km distanță”",
+    "link": "https://www.digi24.ro/stiri/actualitate/social/explozia-din-serbia-s-a-auzit-pana-in-romania-zgomotul-si-trepidatiile-au-fost-infioratoare-si-la-140-de-km-distanta-4076477",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEyJTJGMzEyMzUyOV8zMTIz/NTI5X1NjcmVlbnNob3QtMjAyNi0xMi0x/Mi0wODIwNTEucG5nJmhhc2g9NmY1MGVi/ZDNkM2ZiMzExYjViMTg4ZmYxMTBlYmMwNjE=.png",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-12T08:53:13.000Z"
+  },
+  {
+    "title": "Explozie în Serbia. Apel la donații pentru oamenii afectați, lansat în Timiș",
+    "link": "https://www.realitatea.net/stiri/extern/explozie-in-serbia-apel-la-donatii-pentru-oamenii-afectati-lansat-in-timis-lpweug",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/explozie-belgrad-fotoprofimedia-cpR5t9.webp",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-12T08:51:33.000Z"
+  },
+  {
+    "title": "Ducu Bertzi, mărturisiri cutremurătoare: „În fiecare etapă am pierdut câte ceva”. Regretele artistului și cântecele care au salvat vieți",
+    "link": "https://jurnalul.ro/cultura/muzica/ducu-bertzi-a-murit-interviu-sabina-iosub-regrete-familie-sacrificii-muzica-1051952.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/12/ducu-bertzi-a-murit-interviu-sabina-iosub-regrete-familie-sacrificii-muzica-19039829.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-12T08:50:01.000Z"
+  },
+  {
+    "title": "FRF clarifică scandalul depunctărilor din Superliga! Cum a explicat forul sancțiunile primite de CFR Cluj și Petrolul",
+    "link": "https://adevarul.ro/sport/frf-clarifica-scandalul-depunctarilor-din-2578490.html",
+    "image": "https://cdn.adh.reperio.news/image-f/fbccb8f3-2d71-4cca-9080-08afbcae3021/index.png?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-12T08:49:56.000Z"
+  },
+  {
+    "title": "Ducu Bertzi a murit. Anunțul făcut de familia artistului",
+    "link": "https://www.digi24.ro/stiri/ducu-bertzi-a-murit-anuntul-facut-de-familia-artistului-4076493",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYxMiUyRjEyJTJGMzEyMzY1Ml8zMTIz/NjUyX0R1Y3UtQmVydHppLTEuanBnJmhh/c2g9MzYyMTNmN2I5YWE3NTM1NjhhOGQ1ODkxMzM0NGI1Mzg=.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-12T08:48:25.000Z"
+  },
+  {
+    "title": "A murit legenda folk Ducu Bertzi",
+    "link": "https://www.cotidianul.ro/a-murit-legenda-folk-ducu-bertzi/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-12T08:45:12.000Z"
+  },
+  {
+    "title": "Ninsori, polei și viscol până luni seară. ANM a emis noi avertizări meteo: unde se va depune un strat de zăpadă de până la 30 de centimetri",
+    "link": "https://adevarul.ro/stiri-interne/meteo/ninsori-polei-si-viscol-pana-luni-seara-anm-a-2578492.html",
+    "image": "https://cdn.adh.reperio.news/image-a/ac77d4ee-5a04-4f1e-9227-3cede296b8ae/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-12T08:44:18.000Z"
+  },
+  {
+    "title": "VIDEO: Franța, Germania și Suedia, victorii în meciurile zilei de la CE de handbal feminin",
+    "link": "https://www.g4media.ro/video-handbal-feminin-victorii-pentru-franta-germania-si-suedia-in-grupele-principale-la-euro-2026.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2023/03/minge-handbal.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-12T08:43:08.000Z"
+  },
+  {
+    "title": "România riscă să piardă 2,17 miliarde de euro din PNRR! Bruxelles-ul a identificat 29 de jaloane neîndeplinite. Termen până în februarie 2027",
+    "link": "https://www.gorjonline.ro/romania-risca-sa-piarda-217-miliarde-de-euro-din-pnrr-bruxelles-ul-a-identificat-29-de-jaloane-neindeplinite-termen-pana-in-februarie-2027/",
+    "image": "https://www.gorjonline.ro/wp-content/uploads/2024/05/parlament.jpg",
+    "source": "www.gorjonline.ro",
+    "pubDate": "2026-12-12T08:42:44.000Z"
+  },
+  {
+    "title": "Oțet vândut drept oțet de vin, dar făcut din acid acetic sintetic. Fabrica din județul vecin a fost închisă",
+    "link": "https://seintamplainvalcea.ro/2026/12/12/otet-vandut-drept-otet-de-vin-dar-facut-din-acid-acetic-sintetic-fabrica-din-judetul-vecin-a-fost-inchisa/",
+    "image": "https://seintamplainvalcea.ro/wp-content/uploads/2026/12/AAD854A1-27A1-4BAD-B93D-5174D9508288.png",
+    "source": "seintamplainvalcea.ro",
+    "pubDate": "2026-12-12T08:40:24.000Z"
+  },
+  {
+    "title": "Ducu Bertzi a murit. Cântărețul de folk avea 71 de ani. Anunțul făcut de familie",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/ducu-bertzi-a-murit-cantaretul-de-folk-avea-71-de-2578491.html",
+    "image": "https://cdn.adh.reperio.news/image-1/1ba66042-bff2-49f3-b79e-0d579d33eb47/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-12T08:40:13.000Z"
+  },
+  {
+    "title": "Maghiarele s-au plâns de foame la Oradea. Fanii și rudele le-au adus la hotel mâncare gătită acasă",
+    "link": "https://jurnalul.ro/sport/sporturi/maghiarele-s-au-plans-de-foame-la-oradea-au-luat-cu-asalt-magazinele-iar-fanii-si-rudele-le-au-adus-mancare-de-acasa-1051937.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/12/maghiarele-s-au-plans-de-foame-la-oradea-au-luat-cu-asalt-magazinele-iar-fanii-si-rudele-le-au-adus-mancare-de-acasa-19039800.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-12T08:40:01.000Z"
+  },
+  {
+    "title": "Din cauza lipsei banilor, circulația cu metroul nu mai e sigură. Angajații Metrorex nu au suficiente echipamente de protecție. Problemele reclamate",
+    "link": "https://www.cotidianul.ro/din-cauza-lipsei-banilor-circulatia-cu-metroul-nu-mai-e-sigura-angajatii-metrorex-nu-au-suficiente-echipamente-de-protectie-problemele-reclamate/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-12T08:39:12.000Z"
+  },
+  {
+    "title": "A murit cântărețul de muzică folk Ducu Bertzi. Anunțul făcut de familia artistului",
+    "link": "https://www.mediafax.ro/cultura-media/a-murit-cantaretul-de-muzica-folk-ducu-bertzi-anuntul-facut-de-familia-artistului-23858655",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/ducu-bertzi.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-12T08:38:11.000Z"
+  },
+  {
+    "title": "Cele mai bune 10 țări în care să te retragi la pensie în 2027. Clasamentul surprinde",
+    "link": "https://www.mediafax.ro/life-inedit/cele-mai-bune-10-tari-in-care-sa-te-retragi-la-pensie-in-2027-clasamentul-surprinde-23858653",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/port-1200x800.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-12T08:37:56.000Z"
+  },
+  {
+    "title": "Ar putea fi Rusia în spatele exploziei din Serbia? Analist militar: „Este un risc politic major“",
+    "link": "https://adevarul.ro/securitate-si-aparare/ar-putea-fi-rusia-in-spatele-exploziei-din-serbia-2578481.html",
+    "image": "https://cdn.adh.reperio.news/image-6/692636b7-d163-4e05-a1a1-1b315c710da0/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-12T08:37:08.000Z"
+  },
+  {
+    "title": "Bilanțul exploziei de la fabrica de lângă Belgrad: peste 700 de răniți în urma exploziilor. Cum s-au produs exploziile?",
+    "link": "https://www.mediafax.ro/externe/bilantul-exploziei-de-la-fabrica-de-langa-belgrad-peste-700-de-raniti-in-urma-exploziilor-cum-s-au-produs-exploziile-23858634",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/screenshot-2486-1200x623.png",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-12T08:35:53.000Z"
+  },
+  {
+    "title": "Prognoză meteo specială pentru București. Atenție la următoarele ore",
+    "link": "https://hotnews.ro/prognoza-meteo-speciala-pentru-bucuresti-atentie-la-urmatoarele-ore-2430044",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/dreamstime_m_50704701.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-12T08:35:44.000Z"
+  },
+  {
+    "title": "Cele mai îndrăgite melodii ale lui Ducu Bertzi. Artistul a murit sâmbătă, la 71 de ani",
+    "link": "https://hotnews.ro/cele-mai-indragite-melodii-ale-lui-ducu-bertzi-artistul-a-murit-sambata-la-71-de-ani-2430036",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/ID4513-INQUAM-PHOTOS-BOGDAN-DANESCU.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-12T08:35:34.000Z"
+  },
+  {
+    "title": "Ploaie de stele căzătoare pe cerul României. Când pot fi admirate Geminidele, unul dintre cele mai spectaculoase fenomene astronomice ale anului",
+    "link": "https://adevarul.ro/stil-de-viata/stiinta/ploaie-de-stele-cazatoare-pe-cerul-romaniei-cand-2578484.html",
+    "image": "https://cdn.adh.reperio.news/image-a/a4a974c8-65f6-4bfd-901e-33bea35d0d0a/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-12T08:34:46.000Z"
+  },
+  {
+    "title": "USR acuză PSD că atacă Comisia de la Veneția după verdictul privind legea care a dus la pierderea mandatului lui Dominic Fritz: „Își dă jos masca proeuropeană”",
+    "link": "https://www.gandul.ro/politica/usr-acuza-psd-ca-ataca-comisia-de-la-venetia-dupa-verdictul-privind-legea-care-a-dus-la-pierderea-mandatului-lui-dominic-fritz-isi-da-jos-masca-proeuropeana-21088680",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/09/8128740-mediafax_foto-valentina_sarosi-1-1280x853.jpg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-12T08:33:14.000Z"
+  },
+  {
+    "title": "Caravana Coca-Cola vine la Târgul de Crăciun din Florești, pe 12 decembrie 2026. Unde va putea fi întâlnit Moș Crăciun",
+    "link": "https://clujenii.ro/caravana-coca-cola-targul-de-craciun-floresti-12-decembrie-2026",
+    "image": "https://clujenii.ro/uploads/media/7/articles/media/2026/12/caravana-coca-cola-20261212083252-58b3eb7fe89c18c7.png",
+    "source": "clujenii.ro",
+    "pubDate": "2026-12-12T08:33:08.000Z"
+  },
+  {
+    "title": "Astăzi, 43 de ani fără Nea Mărin. Cum putea Amza Pellea să fie mai tare ca Kirk Douglas.",
+    "link": "https://mariustuca.ro/film/astazi-43-de-ani-fara-nea-marin-cum-putea-amza-pellea-sa-fie-mai-tare-ca-kirk-douglas-81095.html",
+    "image": "https://mariustuca.ro/thumbs/int/2026/12/12/astazi-43-de-ani-fara-nea-marin-cum-putea-amza-pellea-sa-fie-mai-tare-ca-kirk-douglas-86226.jpg",
+    "source": "mariustuca.ro",
+    "pubDate": "2026-12-12T08:31:46.000Z"
+  },
+  {
+    "title": "Avertizare de la meteorologi: Unde va ninge în acest weekend. Stratul de zăpadă ar putea ajunge la 30 de centimetri",
+    "link": "https://www.digi24.ro/meteo/avertizare-de-la-meteorologi-unde-va-ninge-in-acest-weekend-stratul-de-zapada-ar-putea-ajunge-la-30-de-centimetri-4076459",
+    "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjE4JTJGMjU5NjQ0OF8yNTk2/NDQ4X0lOU1RBTlRfWkFQQURBX0JVQ1VS/RVNUSV8wMF9JTlFVQU1fUGhvdG9zX09j/dGF2X0dhbmVhLmpwZyZoYXNoPWVkZDJl/ZTc2NjM4OTA1MzhiYWM4YjllNGUzMjY3ODNl.jpg",
+    "source": "www.digi24.ro",
+    "pubDate": "2026-12-12T08:29:33.000Z"
+  },
+  {
+    "title": "„Durerea lor este și durerea noastră”. Apel la donații în Timiș pentru locuitorii din Serbia afectați de explozie",
+    "link": "https://adevarul.ro/stiri-interne/evenimente/durerea-lor-este-si-durerea-noastra-apel-la-2578487.html",
+    "image": "https://cdn.adh.reperio.news/image-4/429e8667-9ff9-4339-ae47-fc901e685427/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-12T08:28:40.000Z"
+  },
+  {
+    "title": "VIDEO: Anthony Joshua, victorie în meciul vedetă cu Tyson Fury pentru centura WBA la categoria grea",
+    "link": "https://www.g4media.ro/video-anthony-joshua-victorie-in-meciul-vedeta-cu-tyson-fury-pentru-centura-wba-la-categoria-grea.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2025/12/8087061-Hepta_Mediafax_Foto-ABACAPRESS_Hepta.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-12T08:28:28.000Z"
+  },
+  {
+    "title": "Piața mondială a motorinei rămâne sub presiune în 2027. Avertismentul experților",
+    "link": "https://www.gandul.ro/actualitate/piata-mondiala-motorina-presiune-2027-21088649",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/piata-mondiala-a-motorinei-ramane-sub-presiune-in-2027-avertismentul-expertilor3-1280x853.jpg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-12T08:27:02.000Z"
+  },
+  {
+    "title": "Cântărețul de muzică folk Ducu Bertzi a murit în această dimineață. Cei care l-au iubit îi pot aduce un ultim omagiu luni, la Sala Radio",
+    "link": "https://b365.ro/cantaretul-de-muzica-folk-ducu-bertzi-a-murit-in-aceasta-dimineata-cei-care-l-au-iubit-ii-pot-aduce-un-ultim-omagiu-luni-la-sala-radio-632478/",
+    "image": "https://b365.ro/wp-content/uploads/2026/12/ducu-bertzi.jpg",
+    "source": "b365.ro",
+    "pubDate": "2026-12-12T08:26:57.000Z"
+  },
+  {
+    "title": "În lacrimi dubă derby de Cluj: Dan Nistor, purtat pe brațe la despărțire. Și-a luat la revedere de la suporteri și colegi: „Familie. Lumea mă iubește!”",
+    "link": "https://adevarul.ro/sport/in-lacrimi-duba-derby-de-cluj-dan-nistor-purtat-2578478.html",
+    "image": "https://cdn.adh.reperio.news/image-c/c3f14888-1478-4782-b3a7-292495a93fe9/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26c%3D0%252C0.166%252C1%252C0.834%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-12T08:26:44.000Z"
+  },
+  {
+    "title": "Ministrul agriculturii minte când afirmă că „n-are nicio relație” cu familia Popa, ale cărei firme au obținut contracte de sute de milioane de lei pentru irigații. Imaginile de la un botez îl dau de gol pe Florin Barbu\n",
+    "link": "https://www.libertatea.ro/stiri/ministrul-agriculturii-minte-cand-afirma-ca-n-are-nicio-relatie-cu-familia-popa-ale-carei-firme-au-obtinut-contracte-de-sute-de-milioane-de-lei-pentru-irigatii-imaginile-de-la-un-botez-il-dau-de-gol-pe-florin-barbu-6t50qj6",
+    "image": "https://ocdn.eu/pulscms-transforms/1/-anktkpTURBXy8yMmVjNjlkYmI4NDY1ODcxYmNlYjkzMTE4MTQzZGI5Ny5qcGeRlQMAAM0FaM0DCg",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-12T08:26:36.000Z"
+  },
+  {
+    "title": "Proteina care măreşte de cinci ori riscul de cancer al pielii",
+    "link": "https://mariustuca.ro/bizar/proteina-care-mareste-de-cinci-ori-riscul-de-cancer-al-pielii-81094.html",
+    "image": "https://mariustuca.ro/thumbs/int/2026/12/12/proteina-care-mareste-de-cinci-ori-riscul-de-cancer-al-pielii-86225.jpg",
+    "source": "mariustuca.ro",
+    "pubDate": "2026-12-12T08:26:36.000Z"
+  },
+  {
+    "title": "Calendar ortodox 12 decembrie: Sfântul Ierarh Spiridon",
+    "link": "https://mariustuca.ro/credinta/calendar-ortodox-12-decembrie-sfantul-ierarh-spiridon-81093.html",
+    "image": "https://mariustuca.ro/thumbs/int/2026/12/12/calendar-ortodox-12-decembrie-sfantul-ierarh-spiridon-86224.jpg",
+    "source": "mariustuca.ro",
+    "pubDate": "2026-12-12T08:21:35.000Z"
+  },
+  {
+    "title": "La câteva ore după Ryanair, WizzAir își anunță clienții că au o problemă. „Schimbați-vă imediat parolele”",
+    "link": "https://hotnews.ro/la-cateva-ore-dupa-ryanair-wizzair-isi-anunta-clientii-ca-au-o-problema-schimbati-va-imediat-parolele-2430012",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/dreamstime_m_52549737.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-12T08:20:28.000Z"
+  },
+  {
+    "title": "Pui prăjit ca la fast food: de ce iese mai gustos în restaurante și ingredientele care fac diferența",
+    "link": "https://jurnalul.ro/timp-liber/culinar/pui-prajit-ca-la-fast-food-reteta-ingrediente-secrete-1051832.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/12/pui-prajit-ca-la-fast-food-reteta-ingrediente-secrete-19039667.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-12T08:20:01.000Z"
+  },
+  {
+    "title": "„Să trăiești în România e oribil”, „Trenurile sunt oribile”, „Sănătatea e oribilă” – dezbatere online despre viața în România",
+    "link": "https://www.mediafax.ro/life-inedit/sa-traiesti-in-romania-e-oribil-trenurile-sunt-oribile-sanatatea-e-oribila-dezbatere-online-despre-viata-in-romania-23858647",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/8111264-mediafax_foto-alexandru_dobre-1200x800.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-12T08:19:54.000Z"
+  },
+  {
+    "title": "Bloomberg: investitorii iau în calcul o posibilă victorie a lui Marine Le Pen în Franța",
+    "link": "https://solidnews.ro/bloomberg-investitorii-iau-in-calcul-o-posibila-victorie-a-lui-marine-le-pen-in-franta/",
+    "image": "https://solidnews.ro/wp-content/uploads/2026/12/Izobrazhenie-ChatGPT-11-dek.2026-g.16_04_00-1024x576.png",
+    "source": "solidnews.ro",
+    "pubDate": "2026-12-12T08:19:01.000Z"
+  },
+  {
+    "title": "A murit Ducu Bertzi / Artistul se afla internat la spitalul Floreasca de două săptămâni",
+    "link": "https://www.g4media.ro/a-murit-ducu-bertzi-artistul-se-afla-internat-la-ati-de-doua-saptamano.html",
+    "image": "https://www.g4media.ro/wp-content/uploads/2026/12/Ducu-Bertzi-scaled.jpg",
+    "source": "www.g4media.ro",
+    "pubDate": "2026-12-12T08:18:16.000Z"
+  },
+  {
+    "title": "Ducu Bertzi a murit",
+    "link": "https://hotnews.ro/ducu-bertzi-a-murit-2430019",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/agerpres_11704519.jpeg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-12T08:17:31.000Z"
+  },
+  {
+    "title": "Vremea se înrăutățește în România. ANM anunță polei, ninsori și vânt de până la 100 km/h la munte",
+    "link": "https://www.mediafax.ro/social/vremea-se-inrautateste-in-romania-anm-anunta-polei-ninsori-si-vant-de-pana-la-100-km-h-la-munte-23858644",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/02/5490345-mediafax_foto-gabriel_fluerariu-1024x683.jpg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-12T08:17:15.000Z"
+  },
+  {
+    "title": "Ducu Bertzi a murit. Mesajul sfâșietor transmis de familia artistului: „Cu multă durere în suflet vă anunțăm trecerea la cele sfinte”",
+    "link": "https://jurnalul.ro/cultura/muzica/a-murit-ducu-bertzi-cantaret-folk-1051951.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/12/a-murit-ducu-bertzi-cantaret-folk-19039824.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-12T08:17:00.000Z"
+  },
+  {
+    "title": "A murit Ducu Bertzi, celebrul cântăreț de muzică folk din România. Vedetele, în stare de șoc: „Așteptam să ne ducem împreună la concerte”",
+    "link": "https://www.gandul.ro/actualitate/a-murit-ducu-bertzi-celebrul-cantaret-de-muzica-folk-din-romania-vedetele-in-stare-de-soc-asteptam-sa-ne-ducem-impreuna-la-concerte-21088672",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/screenshot-2026-12-12-101604.png",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-12T08:17:00.000Z"
+  },
+  {
+    "title": "De Sfântul Spiridon, ziua se măreşte “cât sare cocoşul peste gard”",
+    "link": "https://mariustuca.ro/obiceiuri-si-traditii/de-sfantul-spiridon-ziua-se-mareste-cat-sare-cocosul-peste-gard-81092.html",
+    "image": "https://mariustuca.ro/thumbs/int/2026/12/12/de-sfantul-spiridon-ziua-se-mareste-cat-sare-cocosul-peste-gard-86223.jpg",
+    "source": "mariustuca.ro",
+    "pubDate": "2026-12-12T08:16:52.000Z"
+  },
+  {
+    "title": "Tudor Chirilă, într-o geacă second-hand la „Vocea României”. A costat doar un leu: „E cea mai ieftină achiziție pe care am făcut-o vreodată”",
+    "link": "https://www.libertatea.ro/entertainment/tudor-chirila-intr-o-geaca-second-hand-de-1-leu-la-vocea-romaniei-ldvpgcm",
+    "image": "https://ocdn.eu/pulscms-transforms/1/qLZktkpTURBXy9hZmQwMTlmNTY3YjRlZTNlOWI4OTIwYjZkYjRkMzI4NS5qcGeRlQMAB80EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-12T08:15:35.000Z"
+  },
+  {
+    "title": "A murit Ducu Bertzi. Artistul folk s-a stins din viață la 71 de ani. Anunțul făcut de familia cântărețului",
+    "link": "https://actualitate.net/a/ducu-bertzi-a-murit",
+    "image": "https://actualitate.net/_image/0253b45ed93814b94c7c2dc90b24e272/r%3A720x480%3Bfit%3Acover/%2F2026%2F12%2FIMG_6408.webp.jpeg",
+    "source": "actualitate.net",
+    "pubDate": "2026-12-12T08:14:52.000Z"
+  },
+  {
+    "title": "ArtDesign Days încheie anul 2026 printr-un eveniment dedicat solidarității, culturii și viitorului dezvoltării urbane",
+    "link": "https://clujenii.ro/artdesign-days-incheie-anul-2026-printr-un-eveniment-dedicat-solidaritatii-culturii-si-viitorului-dezvoltarii-urbane",
+    "image": "https://clujenii.ro/uploads/media/7/articles/media/2026/12/captura-de-ecran-din-2026-12-12-la-10-14-24-20261212081434-2d48a8398cf5436e.png",
+    "source": "clujenii.ro",
+    "pubDate": "2026-12-12T08:14:45.000Z"
+  },
+  {
+    "title": "Ducu Bertzi, unul dintre cei mai îndrăgiți artiști folk din România, a murit",
+    "link": "https://www.radioromaniacultural.ro/sectiuni-articole/muzica-dans-arte/ducu-bertzi-unul-dintre-cei-mai-indragiti-artisti-folk-din-romania-a-murit-id56442.html",
+    "image": "https://www.radioromaniacultural.ro/img.php?u=https%3A%2F%2Fwww.radioromaniacultural.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F12%2F56442%2F17970630990eb434fb.jpeg&amp;w=600",
+    "source": "www.radioromaniacultural.ro",
+    "pubDate": "2026-12-12T08:11:25.000Z"
+  },
+  {
+    "title": "Bebeluș de șapte luni, uitat într-o creșă din Paris! Angajații au plecat acasă și au încuiat clădirea fără să observe că fetița era înăuntru",
+    "link": "https://www.gorjonline.ro/bebelus-de-sapte-luni-uitat-intr-o-cresa-din-paris-angajatii-au-plecat-acasa-si-au-incuiat-cladirea-fara-sa-observe-ca-fetita-era-inauntru/",
+    "image": "https://www.gorjonline.ro/wp-content/uploads/2020/05/bebelus.jpg",
+    "source": "www.gorjonline.ro",
+    "pubDate": "2026-12-12T08:11:23.000Z"
+  },
+  {
+    "title": "„COMPOT”: șase galerii independente aduc sub același acoperiș peste 30 de artiști",
+    "link": "https://zilesinopti.ro/2026/12/12/compot-sase-galerii-independente/",
+    "image": "https://zilesinopti.ro/wp-content/uploads/2026/12/1-header-Expozitie-COMPOT-afis-copy.webp",
+    "source": "zilesinopti.ro",
+    "pubDate": "2026-12-12T08:10:17.000Z"
+  },
+  {
+    "title": "O româncă a fost găsită plină de sânge într-o bisericuță, a dat trei declarații și poliția a făcut 20 de arestări, în Grecia",
+    "link": "https://www.libertatea.ro/stiri/romanca-gasita-plina-de-sange-biserica-salonic-trei-declaratii-politie-20-de-arestari-grecia-kdmv7q0",
+    "image": "https://ocdn.eu/pulscms-transforms/1/haaktkpTURBXy8wODc5NDc5NjZkYTNkZjJkYzUzNTg5MGMyMGYyY2NkYi5qcGeRlQMAB80EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-12T08:07:21.000Z"
+  },
+  {
+    "title": "Coșmar medical. O femeie a purtat timp de cinci ani o foarfecă în intestin, fără să știe. Ce au descoperit medicii",
+    "link": "https://adevarul.ro/stil-de-viata/magazin/cosmar-medical-o-femeie-a-purtat-timp-de-cinci-2578474.html",
+    "image": "https://cdn.adh.reperio.news/image-0/0a3d685b-68cc-4aea-95b4-af6d71c88e54/index.jpeg?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-12T08:05:01.000Z"
+  },
+  {
+    "title": "Schimbare radicală de vreme în următoarele ore. Ce anunță meteorologii ANM pentru acest weekend",
+    "link": "https://www.gandul.ro/stiri/vremea-se-raceste-cod-galben-anm-ninsori-viscol-21088640",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/captura-de-ecran-2026-12-12-095518.png",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-12T08:04:40.000Z"
+  },
+  {
+    "title": "BBC: CIA a interferat în ancheta privind sindromul Havana și a ridiculizat victimele, potrivit unei comisii a Camerei Reprezentanților din SUA",
+    "link": "https://solidnews.ro/bbc-cia-a-interferat-in-ancheta-privind-sindromul-havana-si-a-ridiculizat-victimele-potrivit-unei-comisii-a-camerei-reprezentantilor-din-sua/",
+    "image": "https://solidnews.ro/wp-content/uploads/2026/02/cia_r1e8P.webp",
+    "source": "solidnews.ro",
+    "pubDate": "2026-12-12T08:03:51.000Z"
+  },
+  {
+    "title": "Doliu uriaș în muzică. A murit Ducu Bertzi. Unde și când își pot lua oamenii rămas bun de la îndrăgitul artist",
+    "link": "https://www.realitatea.net/stiri/social/doliu-urias-in-muzica-a-murit-ducu-bertzi-ijocjw",
+    "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/6/2019/08/thumbnail_ducu-berti.jpg",
+    "source": "www.realitatea.net",
+    "pubDate": "2026-12-12T08:03:46.000Z"
+  },
+  {
+    "title": "VIDEO | Ambasadorul Filipinelor vrea să relanseze relațiile economice cu România: Am pierdut numeroase oportunități",
+    "link": "https://www.mediafax.ro/politic/video-ambasadorul-filipinelor-vrea-sa-relanseze-relatiile-economice-cu-romania-am-pierdut-numeroase-oportunitati-23839055",
+    "image": "https://www.mediafax.ro/wp-content/uploads/2026/11/noel-servignon-jpg-e1797057163827-1200x814.jpeg",
+    "source": "www.mediafax.ro",
+    "pubDate": "2026-12-12T08:00:50.000Z"
+  },
+  {
+    "title": "Schimbare majoră la Ierusalim. Ce înseamnă noul guvern condus de Gadi Eisenkot pentru războiul din Orientul Mijlociu, SUA și Europa",
+    "link": "https://www.gandul.ro/international/guvern-gadi-eisenkot-israel-analiza-securitate-21087631",
+    "image": "https://www.gandul.ro/wp-content/uploads/2026/12/8166755-hepta_mediafax_foto-dpa_hepta-1280x853.jpg",
+    "source": "www.gandul.ro",
+    "pubDate": "2026-12-12T08:00:47.000Z"
+  },
+  {
+    "title": "3 din 10 copii de 8 ani sunt supraponderali și obezi. „Există o problemă de alimentație la nivelul familiilor”. Ce spune un medic care face educație pentru sănătate în școli",
+    "link": "https://www.cotidianul.ro/3-din-10-copii-de-8-ani-sunt-supraponderali-si-obezi-exista-o-problema-de-alimentatie-la-nivelul-familiilor-ce-spune-un-medic-care-face-educatie-pentru-sanatate-in-scoli/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2026/12/Eugenia-Foarfeca.jpeg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-12T08:00:35.000Z"
+  },
+  {
+    "title": "Cu ce rămânem după Anul Nadia Comăneci? Anul care ar trebui să aibă consecințe și asupra felului în care ne alegem modelele",
+    "link": "https://www.cotidianul.ro/cu-ce-ramanem-dupa-anul-nadia-comaneci-anul-care-ar-trebui-sa-aiba-consecinte-si-asupra-felului-in-care-ne-alegem-modelele/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2026/12/colectie-numismatica-nadia.bnr-profimedia.jpg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-12T08:00:17.000Z"
+  },
+  {
+    "title": "Greșeala pe care mulți șoferi o fac în diminețile geroase. Când te poate amenda poliția dacă lași motorul pornit",
+    "link": "https://adevarul.ro/stiri-interne/societate/greseala-pe-care-multi-soferi-o-fac-in-diminetile-2578479.html",
+    "image": "https://cdn.adh.reperio.news/image-1/147baf68-b287-48d3-b024-d683abe1e9d1/index.webp?p=w%3D1000%26h%3D600%26a%3D0%26f%3Djpeg&amp;file=image.jpeg",
+    "source": "adevarul.ro",
+    "pubDate": "2026-12-12T08:00:15.000Z"
+  },
+  {
+    "title": "5 știri by Libertatea - Comunicarea nonverbală: „Altă întrebare!” revine, Ziua Constituției la Patriarhie și tăcerea lui Luca Niculescu",
+    "link": "https://www.libertatea.ro/stiri/5-stiri-by-libertatea-comunicarea-nonverbala-alta-intrebare-revine-ziua-constitutiei-la-patriarhie-si-tacerea-lui-luca-niculescu-rnp6pr8",
+    "image": "https://ocdn.eu/pulscms-transforms/1/WJMktkpTURBXy9jMjRlYmFiNDBlMTA5ODIxOWI5Y2ViYjlkZWJiYTBmZC5wbmeRlQMAAM0PAM0IcA",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-12T08:00:10.000Z"
+  },
+  {
+    "title": "Nu doar portocalele! 12 alimente care au mai multă vitamina C și ajută organismul în sezonul răcelilor",
+    "link": "https://jurnalul.ro/viata-sanatoasa/starea-de-sanatate/alimente-bogate-in-vitamina-c-sistem-imunitar-1051717.html",
+    "image": "https://jurnalul.ro/thumbs/landscape/2026/12/12/alimente-bogate-in-vitamina-c-sistem-imunitar-19039453.jpg",
+    "source": "jurnalul.ro",
+    "pubDate": "2026-12-12T08:00:01.000Z"
+  },
+  {
     "title": "Comisia Europeană avertizează asupra pericolului ascuns din spatele cumpărăturilor online de jucării de Crăciun. La ce trebuie să fie atenți părinții",
     "link": "https://www.gandul.ro/actualitate/comisia-europeana-avertizeaza-asupra-pericolului-ascuns-din-spatele-cumparaturilor-online-de-jucarii-de-craciun-la-ce-trebuie-sa-fie-atenti-parintii-21088639",
     "image": "https://www.gandul.ro/wp-content/uploads/2024/10/cumparaturi_online_sursa_Freepik.jpg",
@@ -7,11 +441,32 @@
     "pubDate": "2026-12-12T07:58:37.000Z"
   },
   {
+    "title": "Donald Trump anunță prelungirea armistițiului comercial cu China, care expiră pe 10 ianuarie. „Vom face lucrurile și mai bine”",
+    "link": "https://www.libertatea.ro/stiri/donald-trump-anunta-prelungirea-armistitiului-comercial-cu-china-care-expira-pe-10-ianuarie-vom-face-lucrurile-si-mai-bine-0kcept4",
+    "image": "https://ocdn.eu/pulscms-transforms/1/S4JktkpTURBXy9mNmU5NTZjNGU3MmY3MDM3Y2E4MzhlZGFjZTAxODQyNS5qcGeRlQMADM0EsM0Cow",
+    "source": "www.libertatea.ro",
+    "pubDate": "2026-12-12T07:57:15.000Z"
+  },
+  {
+    "title": "Geopolitica la Zi (103). Forumul de la Doha arată că Europa este irelevantă și în diplomația multilaterală.",
+    "link": "https://solidnews.ro/geopolitica-la-zi-103-forumul-de-la-doha-arata-ca-europa-este-irelevanta-si-in-diplomatia-multilaterala/",
+    "image": "https://solidnews.ro/wp-content/uploads/2026/03/Geopolitica-la-Zi-1024x683.png",
+    "source": "solidnews.ro",
+    "pubDate": "2026-12-12T07:56:45.000Z"
+  },
+  {
     "title": "USR critică PSD pentru atacurile la adresa Comisiei de la Veneția: „Își dă jos masca proeuropeană”",
     "link": "https://www.digi24.ro/stiri/actualitate/politica/usr-critica-psd-pentru-atacurile-la-adresa-comisiei-de-la-venetia-isi-da-jos-masca-proeuropeana-4076425",
     "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwMiUyRjIzJTJGMjYwMzgxM18yNjAz/ODEzX01DWm9QVFEwTUNab1lYTm9QV0Zt/TkRBNE9USm1OamRsT1RRNU5qbG1aamM1/TVRKaU5EWmhZV0l4TXpobF90aHVtYl8u/anBnJmhhc2g9Nzc5MzEwOTYyZjgzNTIyOTQ0ZjhhNmZlN2I4MzBiMDE=.jpg",
     "source": "www.digi24.ro",
     "pubDate": "2026-12-12T07:55:10.000Z"
+  },
+  {
+    "title": "Când poți fi amendat dacă lași motorul pornit iarna pentru a dezgheța parbrizul? Ce prevede Codul Rutier",
+    "link": "https://hotnews.ro/cand-poti-fi-amendat-daca-lasi-motorul-pornit-iarna-pentru-a-dezgheta-parbrizul-ce-prevede-codul-rutier-2429995",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/dreamstime_m_242277930.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-12T07:54:28.000Z"
   },
   {
     "title": "USR acuză PSD că atacă instituțiile europene după verdictul Comisiei de la Veneția: „Își dă jos masca proeuropeană”",
@@ -28,6 +483,13 @@
     "pubDate": "2026-12-12T07:51:56.000Z"
   },
   {
+    "title": "Hans Peter Stihl, industriașul german supranumit „regele drujbelor”, a murit. Compania lui are o fabrică și în România",
+    "link": "https://hotnews.ro/hans-peter-stihl-industriasul-german-supranumit-regele-drujbelor-a-murit-la-94-de-ani-compania-lui-are-o-fabrica-si-in-romania-2429981",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/profimedia-0487392346.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-12T07:50:57.000Z"
+  },
+  {
     "title": "Șumudică, comentarii de mare „domn” la adresa lui U și Emil Boc: „M-am lovit de 3 jacuzzi”/„Să ridice o tortiţă, nu Toortitzi”!",
     "link": "https://clujenii.ro/sumudica-comentarii-de-mare-domn-la-adresa-lui-u-si-emil-boc-m-am-lovit-de-3-jacuzzi-sa-ridice-o-tortita-nu-toortitzi",
     "image": "https://clujenii.ro/uploads/media/7/articles/media/2026/09/marius-sumudica-88e66bf832-1-20260930092131-a78600c6be53d7ff.avif",
@@ -40,6 +502,20 @@
     "image": "https://www.gandul.ro/wp-content/uploads/2026/12/zelenski-trump-nato.webp",
     "source": "www.gandul.ro",
     "pubDate": "2026-12-12T07:50:16.000Z"
+  },
+  {
+    "title": "Date furate de la 500.000 de pasageri Wizz Air, Ryanair, Jet2. Ce măsuri de securitate s-au luat",
+    "link": "https://www.cotidianul.ro/date-furate-de-la-500000-de-pasageri-wizz-air-ryanair-jet2-ce-masuri-de-securitate-s-au-luat/",
+    "image": "https://www.cotidianul.ro/wp-content/uploads/2025/10/og-image-c.jpg",
+    "source": "www.cotidianul.ro",
+    "pubDate": "2026-12-12T07:45:41.000Z"
+  },
+  {
+    "title": "Anchetă încheiată în cazul morții lui Dudu Georgescu! Autoritățile canadiene au stabilit că fostul mare fotbalist s-a sinucis",
+    "link": "https://www.gorjonline.ro/ancheta-incheiata-in-cazul-mortii-lui-dudu-georgescu-autoritatile-canadiene-au-stabilit-ca-fostul-mare-fotbalist-s-a-sinucis/",
+    "image": "https://www.gorjonline.ro/wp-content/uploads/2026/12/dudu.jpg",
+    "source": "www.gorjonline.ro",
+    "pubDate": "2026-12-12T07:40:33.000Z"
   },
   {
     "title": "Uscatul rufelor pe calorifer costă! Greșeala care îți umple casa de mucegai",
@@ -89,6 +565,13 @@
     "image": "https://s.iw.ro/gateway/g/ZmlsZVNvdXJjZT1odHRwJTNBJTJGJTJG/c3RvcmFnZTA4dHJhbnNjb2Rlci5yY3Mt/cmRzLnJvJTJGc3RvcmFnZSUyRjIwMjYl/MkYwOSUyRjI5JTJGMjk4MTY3MF8yOTgx/NjcwX0FudGhyb3BpY18tSW1hZ2luZS1j/dS1jYXJhY3Rlci1pbHVzdHJhdGl2Xy1G/b3RvLVByb2ZpbWVkaWEtMS5qcGcmaGFz/aD0xMTY0MjQwYzNkOWFiZTgwNDJlNTdlYmNiYjAzYjNhMQ==.jpg",
     "source": "www.digi24.ro",
     "pubDate": "2026-12-12T07:34:47.000Z"
+  },
+  {
+    "title": "Prima explicație pentru explozia devastatoare de la fabrica de armament din Serbia. De unde a pornit detonarea",
+    "link": "https://hotnews.ro/prima-explicatie-pentru-explozia-devastatoare-de-la-fabrica-de-armament-din-serbia-de-unde-a-pornit-detonarea-2429985",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/explozie-serbia.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-12T07:32:04.000Z"
   },
   {
     "title": "A murit cea mai bătrână persoană din lume. Ethel Caterham avea peste 117 ani / Cum și-a descris aceasta viața",
@@ -147,6 +630,13 @@
     "pubDate": "2026-12-12T07:19:10.000Z"
   },
   {
+    "title": "Sportul, oglinda unei întregi Românii care nu duce lucrurile până la capăt",
+    "link": "https://hotnews.ro/sportul-oglinda-unei-intregi-romanii-care-nu-duce-lucrurile-pana-la-capat-2429966",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/romania-norvegia-ehf-euro-2026-foto-raed-krishan-golazo-14.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-12T07:18:26.000Z"
+  },
+  {
     "title": "Cum se pregătește o firmă mică pentru un control ITM: actele și verificările care contează",
     "link": "https://www.realitatea.net/stiri/social/cum-se-pregateste-o-firma-mica-pentru-un-control-itm-actele-si-verificarile-care-conteaza-qr3yes",
     "image": "https://www.realitatea.net/insecure/resize:fill:1200:800/format:jpg/plain//storage/media/7/2026/12/control-itm-actele-si-verificarile-care-conteaza-QemtxQ.webp",
@@ -180,6 +670,13 @@
     "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/simona-mirela-miculescu-1200x927.jpg",
     "source": "www.mediafax.ro",
     "pubDate": "2026-12-12T07:14:01.000Z"
+  },
+  {
+    "title": "Gabriel Budescu pleacă de la conducerea CNIR! Cine îi ia locul până în februarie 2027",
+    "link": "https://www.gorjonline.ro/gabriel-budescu-pleaca-de-la-conducerea-cnir-cine-ii-ia-locul-pana-in-februarie-2027/",
+    "image": "https://www.gorjonline.ro/wp-content/uploads/2026/12/cnair.jpg",
+    "source": "www.gorjonline.ro",
+    "pubDate": "2026-12-12T07:13:31.000Z"
   },
   {
     "title": "O femeie a trăit cinci ani cu o foarfecă în intestin. Pacienta a înghițit obiectul și le-a spus doctorilor că este constipată",
@@ -245,6 +742,13 @@
     "pubDate": "2026-12-12T07:03:09.000Z"
   },
   {
+    "title": "Explozia puternică de la fabrica de explozivi din Serbia, înregistrată de seismografele din România",
+    "link": "https://hotnews.ro/explozia-puternica-de-la-fabrica-de-explozibili-din-serbia-inregistrata-de-seismografele-din-romania-2429960",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/dreamstime_m_76657002.jpg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-12T07:01:07.000Z"
+  },
+  {
     "title": "Partener SRL împlinește 30 de ani. Distribuție scule și echipamente, comerț online și energie regenerabilă",
     "link": "https://www.mediafax.ro/comunicate/partener-srl-implineste-30-de-ani-distributie-scule-si-echipamente-comert-online-si-energie-regenerabila-23858363",
     "image": "https://www.mediafax.ro/wp-content/uploads/2026/12/05_prima_flota_masini-1200x765.jpg",
@@ -264,6 +768,13 @@
     "image": "https://ocdn.eu/pulscms-transforms/1/cTqktkpTURBXy9iMjJjOTc3MDE5MTgwYTI1MjE0NjQ1OTQ3YTVmZDg4ZC5qcGeRlQMAzOjNHQrNEFU",
     "source": "www.libertatea.ro",
     "pubDate": "2026-12-12T07:00:11.000Z"
+  },
+  {
+    "title": "Schimbare majoră: Mondialul de fotbal se va vedea pe Netflix",
+    "link": "https://hotnews.ro/schimbare-majora-mondialul-de-fotbal-se-va-vedea-pe-netflix-2429952",
+    "image": "https://hotnews.ro/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-08.52.37.jpeg",
+    "source": "hotnews.ro",
+    "pubDate": "2026-12-12T06:59:01.000Z"
   },
   {
     "title": "Doar 5 lei în plus la pensie. Ce arată ultimele date publicate de Institutul Național de Statistică",
@@ -2639,6 +3150,13 @@
     "pubDate": "2026-12-11T09:51:11.000Z"
   },
   {
+    "title": "Profesor doctor Agripina Rașcu: „Pacienții cu boală venoasă cronică asociază importante comorbidități cardiovasculare și, implicit, un risc de deces crescut. Din acest motiv, această boală poate fi considerată o adevărată problemă de sănătate publică”",
+    "link": "https://www.radioromaniacultural.ro/emisiuni/reconchilliant/profesor-doctor-agripina-rascu-pacientii-cu-boala-venoasa-cronica-asociaza-importante-comorbiditati-cardiovasculare-si-implicit-un-risc-de-deces-crescut-din-acest-motiv-aceasta-boala-poate-fi-considerata-o-adevarata-problema-de-sanatate-publica-id56429.html",
+    "image": "https://www.radioromaniacultural.ro/img.php?u=https%3A%2F%2Fwww.radioromaniacultural.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F11%2F56429%2F17969853358f1476cb.jpg&amp;w=600",
+    "source": "www.radioromaniacultural.ro",
+    "pubDate": "2026-12-11T09:40:02.000Z"
+  },
+  {
     "title": "Cristian Bușoi conduce de azi Ministerul Energiei. Cine este fostul europarlamentar PNL, ce a făcut la Bruxelles și de ce a demisionat Dumitru Chisăliță",
     "link": "https://actualitate.net/a/cristian-busoi-ministrul-energiei-cine-este",
     "image": "https://actualitate.net/_image/e98e7f981b0f1258bb07e1596985184c/r%3A720x480%3Bfit%3Acover/%2F2026%2F12%2Fcristian-busoi.jpg.jpeg",
@@ -2658,6 +3176,13 @@
     "image": "https://actualitate.net/_image/d165597a66fbb53dfaf4505ffe0d0504/r%3A720x480%3Bfit%3Acover/%2F2026%2F12%2Fnicusor-dan.jpg.jpeg",
     "source": "actualitate.net",
     "pubDate": "2026-12-11T09:16:11.000Z"
+  },
+  {
+    "title": "Conf.univ.dr.Florian Berghea: Până la AI, pacienții nu aveau acces la informații furnizate într-un mod atât de „seducător”",
+    "link": "https://www.radioromaniacultural.ro/emisiuni/consultatii/conf-univ-dr-florian-berghea-pana-la-ai-pacientii-nu-aveau-acces-la-informatii-furnizate-intr-un-mod-atat-de-seducator-id56428.html",
+    "image": "https://www.radioromaniacultural.ro/img.php?u=https%3A%2F%2Fwww.radioromaniacultural.ro%2Fuploads%2Fmodules%2Fnews%2F0%2F2026%2F12%2F11%2F56428%2F17969806282a99ba51.jpg&amp;w=600",
+    "source": "www.radioromaniacultural.ro",
+    "pubDate": "2026-12-11T09:15:49.000Z"
   },
   {
     "title": "Octavian Hoandră, despre cartea lui Liviu Man. O libertate cucerită degeaba",
